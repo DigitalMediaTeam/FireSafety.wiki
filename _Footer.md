@@ -1,0 +1,13 @@
+Artefact Type: Game
+Theme: Fire Safety
+Genre: Escape Room Game
+Audience: Children/students learning fire safety
+Software: Unity
+Target Platform: PC
+Setting: House/School/Office
+
+The artefact will be a 3D escape room game to promote fire safety. It will be developed for PC using Unity and aimed at anyone who doesn’t know about fire safety. A first-person perspective will be used to make the game more realistic which is important in a game about safety. The game will be set in a house/public building during a fire. The goal of the game will be to escape from the building whilst following correct fire safety procedures. Everything in the game will be set up as if it is a real fire, such as metal becoming hot and smoke rising upwards. This will allow the player to learn and understand the various procedures that must be taken during a fire.
+
+The game will be enjoyable as well as educational, as it will act much like an escape room. This involves the player searching around the room for a way to escape, making it like a puzzle. However, the player will also have a health bar in this game, making them more aware of the dangers of being in a fire. There will also be a grading system at the end of the level, where the player will be told any mistakes they made and what they could have done better. They will also have the opportunity to retry the level so that they can do everything correctly.
+
+The goal of the project will be to create an immersive experience so that the player can learn about fire safety. This can be achieved by giving the player lots of different possible actions for things to interact with to reflect the many ways that you could deal with a fire in real life.
