@@ -65,3 +65,8 @@ Carbon monoxide alarm - To prevent fire
 Multiple smoke alarms - To prevent fire
 
 Don't plug in too many things - To prevent fire
+
+
+# Extra Ideas
+
+There could be a "training level" like Stanley Parable. When you have finished this you get put into a "real situation" which is like a test to see if you learned everything properly.
