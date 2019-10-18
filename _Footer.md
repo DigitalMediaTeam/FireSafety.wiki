@@ -156,6 +156,9 @@ These will be in a room and you will have to move the player around
 -Shows the player that there are different types of fires and extinguishers for them
 
 
+### Need more ideas for interactable challenges
+
+
 
 ## Trivia Questions
 
