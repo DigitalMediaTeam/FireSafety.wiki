@@ -1,3 +1,5 @@
+# Overview
+
 Artefact Type: Game
 
 Theme: Fire Safety
@@ -18,3 +20,69 @@ The artefact will be a 3D escape room game to promote fire safety. It will be de
 The game will be enjoyable as well as educational, as it will act much like an escape room. This involves the player searching around the room for a way to escape, making it like a puzzle. However, the player will also have a health bar in this game, making them more aware of the dangers of being in a fire. There will also be a grading system at the end of the level, where the player will be told any mistakes they made and what they could have done better. They will also have the opportunity to retry the level so that they can do everything correctly. Also each time they retry they can spawn in a different place in the building so they have to adapt to different situations.
 
 The goal of the project will be to create an immersive experience so that the player can learn about fire safety. This can be achieved by giving the player lots of different possible actions for things to interact with to reflect the many ways that you could deal with a fire in real life.
+
+
+# Fire Safety Methods Research
+
+Smoke alarms
+-If you hear it then you know there’s a fire
+
+Fire escape
+-Safest exit
+
+Phone 999
+-Should be done quickly
+
+Fire extinguisher
+-How to use each different type of fire extinguisher?
+
+Shouting for help at window
+-If you are stuck
+
+Check if door handle is hot using back of hand
+-If you use palm you could get burnt and lose health
+
+Don't use elevator
+-Might get trapped
+
+Stay low
+-Crouching below the smoke
+
+Don't try to take your belongings
+-If you pick up your things you lose movement speed
+
+Wet towel under door
+-Slows down smoke entering the room
+
+Wave bright cloth at window
+-Alerts people outside
+
+Flashlight
+-If there is a power cut due to fire you will need it
+
+Stop drop and roll
+-Some key combination to do this movement to put out fire
+
+Press fire alarm
+-If you see a fire and there is no alarm going off in a public place
+
+Keep flammable objects away from heat
+-To prevent fire
+
+Smoke outdoors only
+-To prevent fire
+
+Keep matches and lighters away from kids
+-To prevent fire
+
+Don't leave a flame unattended
+-To prevent fire
+
+Carbon monoxide alarm
+-To prevent fire
+
+Multiple smoke alarms
+-To prevent fire
+
+Don't plug in too many things
+-To prevent fire
