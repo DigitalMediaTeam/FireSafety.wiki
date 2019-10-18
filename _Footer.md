@@ -75,6 +75,7 @@ Interactable items will glow slightly
 
 When picking up an item it will stay in your hand, you can't carry multiple items. You can then "use" the item on another interactable part of the room or drop the item. For example, you can pick up a piece of cloth and wet it and put it under the door. This would stop the flow of smoke coming into the room. Another example is if you choose to pick up your personal belongings like your backpack it will slow you down a lot and you won't be able to carry anything else. This shows people that during a fire you should never try to save your belongings and just save yourself. Some interactable items would give you multiple choices for example a door handle you can choose to open it with the front or back of your hand. If you choose the front of your hand and the handle is hot, you would burn the palm of your hand and not be able to pick up any items for a short period of time. This teaches people to always test the hot door handle with the back of your hand.
 
+
 Smoke
 
 -Slowly reduces your health
@@ -91,12 +92,6 @@ Smoke
 
 -No health regeneration because its realistic
 
-Grading System
-
--Higher grade for doing the right thing and for escaping quickly
-
--Lower grade for making bad choices and taking damage and being slow
-
 
 Fire
 
@@ -105,3 +100,11 @@ Fire
 -If you have to run through it your clothes will catch on fire
 
 -You can stop drop and roll to put out the fire on yourself
+
+
+Grading System
+
+-Higher grade for doing the right thing and for escaping quickly
+
+-Lower grade for making bad choices and taking damage and being slow
+
