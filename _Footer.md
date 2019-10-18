@@ -108,3 +108,136 @@ When picking up an item it will stay in your hand, you can't carry multiple item
 
 -Lower grade for making bad choices and taking damage and being slow
 
+
+
+# Room Ideas
+
+## Interactable challenges
+These will be in a room and you will have to move the player around
+
+### Torch
+
+-Player must use the flashlight to locate something like a key to the door
+
+-Demonstrates that you need to have a torch in case of a power cut due to electric fire
+
+### Room fills with smoke
+
+-Player must crouch but not lay down or stand up
+
+-Smoke rises but small amounts of heavy toxic gases fall to the ground
+
+-Optimum height to have your head is 30-36 inches above the ground
+
+-So this teaches the player to crouch down in smoke but not too low
+
+### Wet cloth under door
+-Player must find the cloth and put water on it
+
+-Then they must place it under the door to stop the smoke coming in
+
+-This shows the player how to slow down the smoke entering the room
+
+### Fire extinguisher
+
+-Player must use a fire extinguisher on a fire
+
+-Shows the player how to use a fire extinguisher
+
+### Special fire extinguishers
+-Player must pick the right extinguisher to use on the specific type of fire
+-Shows the player that theres different types of fires and extinguishers for them
+
+
+## Trivia Questions
+The questions will all have the same layout of 4 options
+A star * has been placed next to the correct answer for each one
+
+### Which of these is a method for preventing fires?
+-Keep flammable objects away from heat* (Correct)
+-Smoking indoors (Always smoke outdoors)
+-Leaving a flame unattended (Never do this)
+-Plugging lots of appliances into one socket (Could cause overload)
+
+### How often should you check your smoke alarm?
+-At least once a month* (Correct)
+-At least once an hour (Too much)
+-At least once a year (Incorrect)
+-Never (Incorrect)
+
+### Which fire escape sign is correct?
+-Image of correct fire escape sign*
+-Fake sign #1
+-Fake sign #2
+-Fake sign #3
+
+### Where should you usually go if there is a fire?
+-Nearest Fire Escape or exit* (Correct)
+-Elevator (Never go in a elevator during a fire)
+-Toilet (Incorrect)
+-Kitchen (Incorrect)
+
+### What colour label does a CO2 extinguisher have?
+-Black* (Correct)
+-Brown (Incorrect)
+-Red (Water)
+-Yellow (Wet chemicals)
+
+### Which extinguisher has a cream label?
+-Foam* (Correct)
+-Dry Powder (Blue)
+-Water (Red)
+-Wet Chemical (Yellow)
+
+### What type of extinguisher should be used on flammable gases?
+-Dry Powder* (Correct)
+-Foam (Liquids)
+-Water (Combustibles e.g. Wood/Paper)
+-CO2 (Electric/Liquids)
+
+### What type of fire would you use a wet chemical extinguisher for?
+-Cooking oil/fat* (Correct)
+-Electrical equipment (Dry powder/CO2)
+-Flammable liquid (Foam/Dry powder/CO2)
+-Flammable gases (Dry powder)
+
+### What shouldn't you shout in the event of a fire?
+-Bingo!* (Correct)
+-Fire! (This would work)
+-Help! (This could work)
+-Call 999! (This could work)
+
+### How should you check if a door is hot?
+-Feel it with the back of your hand* (Correct)
+-Feel it with the palm of your hand (It might get burnt and you need it)
+-Open it (Smoke and heat could come in)
+-Lick it (Incorrect)
+
+### Which of these should you do if your clothes catch on fire?
+-Stop, drop and roll* (Correct)
+-Pop, chop and roll (Incorrect)
+-Plop in a bowl (Incorrect)
+-Drop, stop and troll (Incorrect)
+
+### Which of these is not a way you could alert people of a fire?
+-Posting about it online* (They will know but wont help)
+-Pressing a fire alarm
+-Shouting for help
+-Waving a bright cloth out of a window
+
+### What should you do if you see a fire?
+-Alert other people and exit the building (Correct)
+-Pick up your valuable belongings (Don't do this)
+-Film it (Don't do this)
+-Try to put it out (Leave it to professionals)
+
+### Who should you call in a fire?
+-999* (Correct)
+-Ghostbusters (Incorrect)
+-Your mum (Incorrect)
+-Domino's (Incorrect)
+
+### Need more questions about smoke
+
+### Need more questions about smoke alarms
+
