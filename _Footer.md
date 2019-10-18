@@ -24,65 +24,44 @@ The goal of the project will be to create an immersive experience so that the pl
 
 # Fire Safety Methods Research
 
-Smoke alarms
--If you hear it then you know there’s a fire
+Smoke alarms - If you hear it then you know there’s a fire
 
-Fire escape
--Safest exit
+Fire escape - Safest exit
 
-Phone 999
--Should be done quickly
+Phone 999 - Should be done quickly
 
-Fire extinguisher
--How to use each different type of fire extinguisher?
+Fire extinguisher - How to use each different type of fire extinguisher?
 
-Shouting for help at window
--If you are stuck
+Shouting for help at window - If you are stuck
 
-Check if door handle is hot using back of hand
--If you use palm you could get burnt and lose health
+Check if door handle is hot using back of hand - If you use palm you could get burnt and lose health
 
-Don't use elevator
--Might get trapped
+Don't use elevator - Might get trapped
 
-Stay low
--Crouching below the smoke
+Stay low - Crouching below the smoke
 
-Don't try to take your belongings
--If you pick up your things you lose movement speed
+Don't try to take your belongings - If you pick up your things you lose movement speed
 
-Wet towel under door
--Slows down smoke entering the room
+Wet towel under door - Slows down smoke entering the room
 
-Wave bright cloth at window
--Alerts people outside
+Wave bright cloth at window - Alerts people outside
 
-Flashlight
--If there is a power cut due to fire you will need it
+Flashlight - If there is a power cut due to fire you will need it
 
-Stop drop and roll
--Some key combination to do this movement to put out fire
+Stop drop and roll - Some key combination to do this movement to put out fire
 
-Press fire alarm
--If you see a fire and there is no alarm going off in a public place
+Press fire alarm - If you see a fire and there is no alarm going off in a public place
 
-Keep flammable objects away from heat
--To prevent fire
+Keep flammable objects away from heat - To prevent fire
 
-Smoke outdoors only
--To prevent fire
+Smoke outdoors only - To prevent fire
 
-Keep matches and lighters away from kids
--To prevent fire
+Keep matches and lighters away from kids - To prevent fire
 
-Don't leave a flame unattended
--To prevent fire
+Don't leave a flame unattended -To prevent fire
 
-Carbon monoxide alarm
--To prevent fire
+Carbon monoxide alarm - To prevent fire
 
-Multiple smoke alarms
--To prevent fire
+Multiple smoke alarms - To prevent fire
 
-Don't plug in too many things
--To prevent fire
+Don't plug in too many things - To prevent fire
