@@ -121,6 +121,7 @@ These will be in a room and you will have to move the player around
 
 -Demonstrates that you need to have a torch in case of a power cut due to electric fire
 
+
 ### Room fills with smoke
 
 -Player must crouch but not lay down or stand up
