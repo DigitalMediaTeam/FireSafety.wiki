@@ -12,14 +12,14 @@ The artefact is a fire safety game, an educational game, aimed to help individua
  The  game is a 3D educational game, where the lead character must escape from a place whilst cautiously following fire safety instructions. 
 ## THE DIGITAL ARTEFACT’S FEATURES
 The features the game will possess are below:
-•	The main character will be able to interact with the environment, for example, the main character  will be able to interact with the fire action board(which includes zooming in and out of items of interest), picking up items of interest.
-•	The character will be able to walk, run or jump.
-•	The main player can save the game(It will work as in-game saves).
-•	The lead character will be able to save people trapped in fires.
-•	The main player can die of smoke inhalation.
+1. The main character will be able to interact with the environment, for example, the main character  will be able to interact with the fire action board(which includes zooming in and out of items of interest), picking up items of interest.
+2. The character will be able to walk, run or jump.
+3. The main player can save the game(It will work as in-game saves).
+4. The lead character will be able to save people trapped in fires.
+5. The main player can die of smoke inhalation.
 The digital artefact will possess 4 game mechanics which include:
-•	Physics
-•	Internal Economy
+1.Physics
+•Internal Economy
 •	Tactical Manoeuvring
 •	Level Progression
 ### PHYSICS
