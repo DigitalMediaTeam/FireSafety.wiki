@@ -1,11 +1,11 @@
 # Summary
-	This summary will provide a synopsis of the digital artefact that my team plans to create, it will examine the following
-	* The digital artefact’s context.
-	* The digital artefact’s genre.
-	* The digital artefact’s features.
-	* The digital artefact’s platforms. 
-	* The digital artefact’s audience.
-	* The digital artefact’s visual style.
+This summary will provide a synopsis of the digital artefact that my team plans to create, it will examine the following:
+1. The digital artefact’s context.
+2. The digital artefact’s genre.
+3. The digital artefact’s features.
+4. The digital artefact’s platforms. 
+5. The digital artefact’s audience.
+6. The digital artefact’s visual style.
 ## THE DIGITAL ARTEFACT’S CONTEXT
 The artefact is a fire safety game, an educational game, aimed to help individuals escape from a fire.  The protagonist is going to be in a building, be it  an office or a home, where the fire alarm rings or where the fire begins; the protagonist must find a way out of the building whilst carefully following fire safety guidelines. During the process of escaping, the main character can choose to explore the environment and save lives in the process.
 ## THE DIGITAL ARTEFACT’S GENRE
