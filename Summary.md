@@ -17,42 +17,43 @@ The features the game will possess are below:
 - The main player can save the game(It will work as in-game saves).
 - The lead character will be able to save people trapped in fires.
 - The main player can die of smoke inhalation.
+
 The digital artefact will possess 4 game mechanics which include:
 1. Physics
 2. Internal Economy
 3. Tactical Maneuvering
 4. Level Progression
 ### PHYSICS
-	What is Physics? Physics is the science of motion and force in the game world 
+What is Physics? Physics is the science of motion and force in the game world 
 (Adams Ernest and Dormans, 2012). The main player will be able to walk, run or jump. The 
 fire as well as the smoke will be able to move and spread.
 ### INTERNAL ECONOMY
-	What is Internal Economy? Internal Economy of a game portrays the resources 
+What is Internal Economy? Internal Economy of a game portrays the resources 
 the player knows about and attempts to control, including data that can be shown by 
 means of the User Interface or structures that forms the win or loss conditions 
 (Adams Ernest, 2014). The main player will have a health bar that must not be empty. If 
 the healthy bar is empty, the main player will fail the mission and die in the process.
-### TACTICAL MANOEUVRING 
-	What is Tactical Manoeuvring? Tactical manoeuvring are the difficulties 
+### TACTICAL MANEUVERING 
+What is Tactical Maneuvering? Tactical maneuvering are the difficulties 
 associated with moving game items through a space that contains both versatile and 
 hostile units (Adams Ernest, 2014). The lead character is tasked with escaping from a fire 
 incident present in a building.  The lead character can save lives and pick up items of 
 interest whilst escaping from the building.
 ### LEVEL PROGRESSION
-	Level Progression is a game mechanic where the player must finish a lot of activities which may involve collecting an ability to move forward in a game (Adams Ernest, 2014). The level is completed once the main player goes through the exit door.
+Level Progression is a game mechanic where the player must finish a lot of activities which may involve collecting an ability to move forward in a game (Adams Ernest, 2014). The level is completed once the main player goes through the exit door.
 
 ## THE DIGITAL ARTEFACT’S PLATFORM
  The intended platform for the digital artefact is the PC system, it will be available on Windows, Mac and Linux Operating Systems.
 
 ## THE DIGITAL ARTEFACT’S AUDIENCE
-	The digital artefact’s audience will be students 
+The digital artefact’s audience will be students 
 
 ## THE DIGITAL ARTEFACT’S VISUAL STYLE
-	The Digital Artefact’s visual style is the photorealistic visual style.
+The Digital Artefact’s visual style is the photo realistic visual style.
 
 ## REFERENCES AND BIBLIOGRAPHY
-	Adams, E. (2014). Fundamentals of game design. 3rd ed. [Berkeley, Calif.]: New Riders.
-Adams, E. and Dormans, J. (2012). Game mechanics. Berkeley, Calif: New Riders.
+- Adams, E. (2014). Fundamentals of game design. 3rd ed. [Berkeley, Calif.]: New Riders.
+- Adams, E. and Dormans, J. (2012). Game mechanics. Berkeley, Calif: New Riders.
 
 
 
