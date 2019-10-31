@@ -26,7 +26,7 @@ UI Requirements 	MOSCOW
 1.	There is a timer/health/oxygen bar on the top right	
 2.	The question will be displayed on the bottom of the screen	
 3.	A “Correct” text will appear in the middle of the screen when answering a question correctly	
-4.	Text in the middle of the screen will appear correcting the player if the incorrect 	
+4.	Text in the middle of the screen will appear correcting the player if the incorrect answer is chosen	
 
 
 
