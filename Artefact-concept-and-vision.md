@@ -12,4 +12,4 @@ https://imgur.com/hlIEpmS
 
 Flow Chart
 
-https://imgur.com/fm6yoOB
+https://imgur.com/a/fm6yoOB
