@@ -22,7 +22,7 @@ Figure 1 CEL SHADED VISUAL STYLE OF THE SIMILAR ARTEFACT, (http://tiny.cc/6obbgz
 ## INPUT METHODOLOGIES
 Furthermore, Fire Safety Educational Game’s platform is the PC system utilizing the mouse and keyboard as its input methods.
 ## RULES AND LOGIC
-                Moreover, the rules and the logic in the Fire Safety Game births its game mechanics, and its game mechanics births its gameplay, (Adams Ernest and Dormans, 2012).   Gameplay are the challenges the game imposes on the player, and the actions the game permits the player to perform, (Adams Ernest and Dormans, 2012). For example, The main player in the fire safety educational game does not have infinite health, the character can die and fail the mission. The level can never progress if the main player does not complete the objective. 
+Moreover, the rules and the logic in the Fire Safety Game births its game mechanics, and its game mechanics births its gameplay, (Adams Ernest and Dormans, 2012).   Gameplay are the challenges the game imposes on the player, and the actions the game permits the player to perform, (Adams Ernest and Dormans, 2012). For example, The main player in the fire safety educational game does not have infinite health, the character can die and fail the mission. The level can never progress if the main player does not complete the objective. 
  REFERENCES AND BIBLIOGRAPHY
 1. Adams, E. (2014). Fundamentals of game design. 3rd ed. [Berkeley, Calif.]: New Riders.
 2. Adams, E. and Dormans, J. (2012). Game mechanics. Berkeley, Calif: New Riders.
