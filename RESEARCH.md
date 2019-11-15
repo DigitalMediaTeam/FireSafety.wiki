@@ -1,8 +1,8 @@
-                           # RESEARCH
-                This research will assess and analyse the art style, design considerations, input methodologies, rules and logic used by a similar artefact. The similar artefact is below
+# RESEARCH
+This research will assess and analyse the art style, design considerations, input methodologies, rules and logic used by a similar artefact. The similar artefact is below
 * Fire Safety Educational game(http://tiny.cc/6obbgz, 2015)
 ## Design Considerations
-                Firstly, design considerations of a game deal with the game mechanics, ideas and components used in that game. In the similar artefact, the game mechanics used include:
+Firstly, design considerations of a game deal with the game mechanics, ideas and components used in that game. In the similar artefact, the game mechanics used include:
 * Physics
 * Internal economy
 * Level Progression
@@ -24,9 +24,9 @@ Furthermore, Fire Safety Educational Game’s platform is the PC system utilizin
 ## RULES AND LOGIC
                 Moreover, the rules and the logic in the Fire Safety Game births its game mechanics, and its game mechanics births its gameplay, (Adams Ernest and Dormans, 2012).   Gameplay are the challenges the game imposes on the player, and the actions the game permits the player to perform, (Adams Ernest and Dormans, 2012). For example, The main player in the fire safety educational game does not have infinite health, the character can die and fail the mission. The level can never progress if the main player does not complete the objective. 
  REFERENCES AND BIBLIOGRAPHY
-•	Adams, E. (2014). Fundamentals of game design. 3rd ed. [Berkeley, Calif.]: New Riders.
-•	Adams, E. and Dormans, J. (2012). Game mechanics. Berkeley, Calif: New Riders.
-•	Fire Safety Educational Game, 2015. https://www.youtube.com/watch?v=J9VP9v6g3FA
+1. Adams, E. (2014). Fundamentals of game design. 3rd ed. [Berkeley, Calif.]: New Riders.
+2. Adams, E. and Dormans, J. (2012). Game mechanics. Berkeley, Calif: New Riders.
+3. Fire Safety Educational Game, 2015. https://www.youtube.com/watch?v=J9VP9v6g3FA
 
 
  
