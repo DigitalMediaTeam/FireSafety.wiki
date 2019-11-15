@@ -1,4 +1,4 @@
-# RESEARCH
+# Research
 This research will assess and analyse the art style, design considerations, input methodologies, rules and logic used by a similar artefact. The similar artefact is below
 * Fire Safety Educational game(http://tiny.cc/6obbgz, 2015)
 ## Design Considerations
