@@ -1,4 +1,13 @@
-Welcome to the FireSafety wiki!
+This project repository contains all of our team work for the COMP1597 Digital Media Production coursework. This includes our artefact concept and vision, artefact requirements, project plan, prototype designs and evaluation and teamworking and minutes.
+
+Team Members:
+Gabriel Alabi
+Jiawei Zhen
+Joseph Gallear
+Neshko Manev
+Samuel Cabal
+
+## Contents
 
 ### [Artefact Concept and Vision](https://github.com/DigitalMediaTeam/FireSafety/wiki/Artefact-Concept-and-Vision)
 
