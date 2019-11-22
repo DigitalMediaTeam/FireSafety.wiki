@@ -95,7 +95,7 @@ Time: 10:00 AM
 
 Location: KW102
 
-Members Present: Jiawei, Joseph, Neshko, Samuel
+Members Present: Gabriel, Jiawei, Joseph, Neshko, Samuel
 
 Topic: Legal, Social, Ethical and Professional Issues
 
