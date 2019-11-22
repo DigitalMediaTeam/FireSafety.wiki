@@ -37,7 +37,11 @@ Location: KW102
 
 Members Present: Gabriel, Jiawei, Joseph, Neshko, Samuel
 
-Topic 1: 
+Topic: Conceptual Design
+
+Discussion: Identify what the prototype will do and how, create some basic user interface designs
+
+Outcome: Created low-fidelity prototypes for the user interface of the game, including the menu and the questions screen. Also refined the concept for the artefact including coming up with more requirements for the game.
 
 
 ## Meeting 25/10/2019
@@ -48,7 +52,11 @@ Location: KW102
 
 Members Present: Jiawei, Neshko, Samuel
 
-Topic 1: 
+Topic: Project Requirements
+
+Discussion: Defining the concept requirements and prioritising them using the MoSCoW technique.
+
+Outcome: 
 
 
 ## Meeting 1/11/2019
