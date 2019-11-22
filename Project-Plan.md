@@ -38,12 +38,15 @@ The score system will be tracking the player's choices and actions throughout th
 The characters in the game will include the player, firemen and civilians. These need to be modelled early so that the engineers can create the movement for the characters in Unity. The characters will also need to be rigged and textured so that they are ready to be put into the game.
 
 ### Model and Texture Interactive Objects
-The interactive objects in the game will include fire extinguishers, doors, windows, fire alarms and elevators. These will need to be modelled and textured early so that the engineers can create the functionality.
+The interactive objects in the game will include fire extinguishers, doors, windows, fire alarms and elevators. These will need to be modelled and textured early so that the engineers can create the functionality for them. These objects will fill out most of the level as they create the gameplay.
 
 ### Model, Texture and Light First Level
+The first level will be an indoor environment which will be filled with props, some of which have been created already. This has to be relatively late in development as it relies on the designer planning out the layout of the level. The level will also need to be textured with materials, and lights will need to be added to make it playable. These models will then be imported into Unity so that the engineers can add functionality to it.
 
 ### Model, Texture and Light Second Level
+The second level will be an indoor environment which will be filled with props, some of which have been created already. This has to be relatively late in development as it relies on the designer planning out the layout of the level. The level will also need to be textured with materials, and lights will need to be added to make it playable. These models will then be imported into Unity so that the engineers can add functionality to it.
 
 ### Model, Texture and Light Third Level
+The third level will be an indoor environment which will be filled with props, some of which have been created already. This has to be relatively late in development as it relies on the designer planning out the layout of the level. The level will also need to be textured with materials, and lights will need to be added to make it playable. These models will then be imported into Unity so that the engineers can add functionality to it.
 
 # Designer Tasks
