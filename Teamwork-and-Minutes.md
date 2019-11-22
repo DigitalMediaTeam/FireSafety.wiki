@@ -11,7 +11,7 @@ Members Present: Gabriel, Jiawei, Joseph, Samuel
 
 Topic 1: Brainstorming
 
-Discussion: Generating ideas for the 
+Discussion: Generating ideas for the artefact concept using brainstorming techniques
 
 Outcome: Came up with the idea for a fire safety game
 
