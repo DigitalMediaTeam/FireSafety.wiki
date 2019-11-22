@@ -15,7 +15,7 @@ Flow Chart
 
 https://imgur.com/a/fm6yoOB
 
-
+![](https://github.com/DigitalMediaTeam/FireSafety/blob/master/img022.jpg)
 
 # Overview
 
