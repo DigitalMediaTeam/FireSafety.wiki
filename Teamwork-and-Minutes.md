@@ -1,8 +1,7 @@
-# Meeting Minutes
 This page will contain the notes for each weekly meeting of the team, including the date, time, location, and members present (alphabetical order). It will also describe the topic and outcome of each meeting.
 
 
-## Meeting 4/10/2019
+# Meeting 4/10/2019
 
 Time: 10:00 AM
 
@@ -13,7 +12,7 @@ Members Present: Gabriel, Jiawei, Joseph, Samuel
 Topic 1: Brainstorming
 
 
-## Meeting 11/10/2019
+# Meeting 11/10/2019
 
 Time: 10:00 AM
 
@@ -24,7 +23,7 @@ Members Present: Gabriel, Jiawei, Joseph, Neshko, Samuel
 Topic 1: 
 
 
-## Meeting 18/10/2019
+# Meeting 18/10/2019
 
 Time: 10:00 AM
 
@@ -35,7 +34,7 @@ Members Present: Gabriel, Jiawei, Joseph, Neshko, Samuel
 Topic 1: 
 
 
-## Meeting 25/10/2019
+# Meeting 25/10/2019
 
 Time: 10:00 AM
 
@@ -46,7 +45,7 @@ Members Present: Jiawei, Neshko, Samuel
 Topic 1: 
 
 
-## Meeting 1/11/2019
+# Meeting 1/11/2019
 
 Time: 10:00 AM
 
@@ -57,7 +56,7 @@ Members Present: Gabriel, Joseph, Neshko, Samuel
 Topic 1: 
 
 
-## Meeting 15/11/2019
+# Meeting 15/11/2019
 
 Time: 10:00 AM
 
@@ -68,7 +67,7 @@ Members Present: Gabriel, Joseph, Neshko, Samuel
 Topic 1: 
 
 
-## Meeting 22/10/2019
+# Meeting 22/10/2019
 
 Time: 10:00 AM
 
