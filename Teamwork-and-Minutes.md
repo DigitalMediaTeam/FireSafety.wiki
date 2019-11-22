@@ -11,9 +11,9 @@ Members Present: Gabriel, Jiawei, Joseph, Samuel
 
 Topic: Brainstorming
 
-Discussion: Generating ideas for the artefact concept using brainstorming techniques
+Discussion: Generating ideas for the artefact concept using brainstorming techniques.
 
-Outcome: Came up with the idea for a video game which is based on fire safety, added details to the artefact concept and vision page on the repository
+Outcome: Came up with the idea for a video game which is based on fire safety, added details to the artefact concept and vision page on the repository.
 
 ## Meeting 11/10/2019
 
@@ -25,9 +25,9 @@ Members Present: Gabriel, Jiawei, Joseph, Neshko, Samuel
 
 Topic: Project Management 
 
-Discussion: Which websites and software should we use for the most effective project management. We need a task list, schedule and repository
+Discussion: Which websites and software should we use for the most effective project management? We need a task list, schedule and repository.
 
-Outcome: Signed up to Trello, Teamweek and GitHub so that they can be used for project management 
+Outcome: Signed up to Trello, Teamweek and GitHub so that they can be used for project management.
 
 ## Meeting 18/10/2019
 
@@ -39,7 +39,7 @@ Members Present: Gabriel, Jiawei, Joseph, Neshko, Samuel
 
 Topic: Conceptual Design
 
-Discussion: Identify what the prototype will do and how, create some basic user interface designs
+Discussion: Identify what the prototype will do and how, create some basic user interface designs.
 
 Outcome: Created low-fidelity prototypes for the user interface of the game, including the menu and the questions screen. Also refined the concept for the artefact including coming up with more requirements for the game.
 
@@ -56,7 +56,7 @@ Topic: Project Requirements
 
 Discussion: Defining the concept requirements and prioritising them using the MoSCoW technique.
 
-Outcome: 
+Outcome: Created a list of requirements for the game and added it to the repository. The requirements have also been sorted using the MoSCoW technique to decide the priority of each element.
 
 
 ## Meeting 1/11/2019
@@ -67,7 +67,11 @@ Location: KW102
 
 Members Present: Gabriel, Joseph, Neshko, Samuel
 
-Topic 1: 
+Topic: Prototype Design
+
+Discussion: How can user centred design be incorporated into high-fidelity prototypes of our artefact?
+
+Outcome: Created a high-fidelity prototype for the artefact based on the designs and requirements list created previously.
 
 
 ## Meeting 15/11/2019
@@ -78,7 +82,11 @@ Location: KW102
 
 Members Present: Gabriel, Joseph, Neshko, Samuel
 
-Topic 1: 
+Topic: Heuristic Evaluation
+
+Discussion: How do the requirements of our prototypes fit into the heuristics and how can they be improved?
+
+Outcome: Evaluated the prototypes individually using heuristics and project requirements to see which aspects need more development.
 
 
 ## Meeting 22/10/2019
@@ -89,4 +97,8 @@ Location: KW102
 
 Members Present: Jiawei, Joseph, Neshko, Samuel
 
-Topic 1: 
+Topic: Legal, Social, Ethical and Professional Issues
+
+Discussion: Are there any potential issues surrounding our game concept in relation to legal, ethical, social and professional standards?
+
+Outcome: Assessed potential issues with our game and wrote them down individually.
