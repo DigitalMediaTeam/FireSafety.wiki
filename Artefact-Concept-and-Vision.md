@@ -19,7 +19,7 @@ https://imgur.com/a/fm6yoOB
 ![](https://github.com/DigitalMediaTeam/FireSafety/blob/master/img023.jpg)
 ![](https://github.com/DigitalMediaTeam/FireSafety/blob/master/img024.jpg)
 
-Sketches for certain locations in game by Jiawei Zhen
+isometric Sketches for certain locations in game by Jiawei Zhen
 ![](https://github.com/DigitalMediaTeam/FireSafety/blob/master/IMG_20191025_115104.jpg)
 ![](https://github.com/DigitalMediaTeam/FireSafety/blob/master/IMG_20191025_115120.jpg)
 ![](https://github.com/DigitalMediaTeam/FireSafety/blob/master/IMG_20191025_115111.jpg)
