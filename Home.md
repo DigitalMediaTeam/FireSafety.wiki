@@ -26,4 +26,4 @@ This project repository contains all of our team work for the COMP1597 Digital M
 
 ### [Prototype Design and Evaluation](https://github.com/DigitalMediaTeam/FireSafety/wiki/Prototype-Design-and-Evaluation)
 
-### [Teamwork and Minutes](https://github.com/DigitalMediaTeam/FireSafety/wiki/Teamwork-and-Minutes)
+### [Teamworking and Minutes](https://github.com/DigitalMediaTeam/FireSafety/wiki/Teamwork-and-Minutes)
