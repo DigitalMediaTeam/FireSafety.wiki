@@ -28,7 +28,7 @@ This is the second level of the game in which the player will have to use the me
 This is the third and final level of the game in which the player will be tested on what they have learnt and will have to put out a fire. This will combine all of the mechanics from the other levels to create more of a challenge for the player. The player will need to follow the correct safety procedures from real life throughout the level.
 
 ### Implement Score System
-
+The score system will be tracking the player's choices and actions throughout the game. At the end of the game, the player will be graded based on how they followed the correct fire safety procedures. The player will also be given information about how they could have improved their score and will be given the option to retry the game. This will be implemented using an integer variable that will be modified throughout the game and will be compared to a grading system at the end.
 
 
 # Artist Tasks
