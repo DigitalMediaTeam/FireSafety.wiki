@@ -11,6 +11,9 @@ Members Present: Gabriel, Jiawei, Joseph, Samuel
 
 Topic 1: Brainstorming
 
+Discussion: Generating ideas for the 
+
+Outcome: Came up with the idea for a fire safety game
 
 ## Meeting 11/10/2019
 
