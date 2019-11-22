@@ -10,13 +10,13 @@ The player movement is a key requirement for the game as it will allow the playe
 The interactive objects form most of the gameplay in the artefact. They are present throughout all levels and so it is important that they are created early in development. Some examples of interactive objects are fire extinguishers, doors, windows, fire alarms and elevators. The player will be able to interact with or pick up these objects to help them progress through the level by escaping or by putting out the fire.
 
 ### Implement Questions System
-
+The questions system is a core feature of the game as the player will need to answer trivia questions at certain points throughout each level. This will ensure that the player has the knowledge required in a real fire situation. The development of this will require UI from the designer which is why it is not at the beginning of the development process. The player will be presented with a question and four possible answers. If they select the correct answer, they will gain score and progress through the level. If they select the incorrect answer, the question will be explained to them to ensure that they learn more about the topic of fire safety.
 
 ### Implement Health System
-
+The health system is part of the in-game UI or HUD which will be displayed to the player throughout each level. The player will need to maintain their health throughout the level as practice for a real life fire situation. This will include staying away from fire, ducking through smoke and not touching hot objects. If the player does anything dangerous, they will lose health. If they lose all of their health they will have to restart the level and try again.
 
 ### Implement Timer System
-
+The timer system is part of the in-game UI or HUD which will be displayed to the player throughout each level. The purpose of this system is to give the player a feeling of danger, as in a real fire they would not have an unlimited amount of time to escape. This is vital to creating a realistic representation of a fire as in this situation decisions have to be made quickly in order to escape and alert other people. This feature will be implemented with a clock that is constantly counting down. It is possible that certain actions from the player could grant them more or less time to escape or put out the fire.
 
 ### Implement First Level
 This is the first level of the game in which the player will learn the mechanics and will have to escape a fire whilst following the correct safety procedures that would be required in real life.
