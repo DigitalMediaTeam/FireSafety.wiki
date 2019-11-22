@@ -1,4 +1,4 @@
-This page will contain a full breakdown of the development plan for term 2. This information will be displayed in the form of a gantt chart for each role, as well as a description of each task.
+This page will contain a full breakdown of the development plan for term 2. This information will be displayed in the form of a Gantt chart for each role, as well as a description of each task. The tasks in the Gantt chart have been prioritised so that any tasks that are dependent on others will be later in the development process. The workflow will mainly start with the designer who will plan out each task. The artists will then create the assets for the engineers to implement into the game. Whilst the engineers are waiting for assets, pseudo-code or prototypes can be used to plan out the scripts that will be used once the assets have been created. In addition to this, the designer and the artists will work together to achieve the project vision. This will ensure that everyone constantly has work to do, rather than relying on other team members' tasks to continue development. Although the schedules present a plan for the project development, this plan may need to be changed during the process to adapt to any unforeseen issues or additions.
 
 # Engineer Tasks
 ![Engineer Gantt Chart](https://i.imgur.com/PcKDFsp.png)
@@ -52,4 +52,23 @@ The third level will be an indoor environment which will be filled with props, s
 # Designer Tasks
 ![Designer Gantt Chart](https://i.imgur.com/DgjxZQJ.png)
 ## Designer Task Descriptions
-### task1
+### Design Characters
+The characters in the game will include the player, firemen and civilians. These need to be designed early so that the artists can model them ready for the engineers to add the player movement. The characters in the game will not need to have complicated designs and will mostly just need to be authentic to real life. For example, research will need to be done into the typical uniform of a fire fighter, possibly across the world as well as in England.
+
+### Design Questions UI
+The questions UI will be simple to design as it involves a question and four answers appearing on the screen as an overlay. The player will need to select an answer and will then be told if it is correct or incorrect. Some questions will also include images which will need to be planned for.
+
+### Design In-game UI
+The in-game UI will include health and a timer, along with any other necessary HUD elements. This will be displayed on the player's screen at all times, so it will need to be non-intrusive as well as informative. This task will not require much time as the HUD will be kept to a minimum to replicate real life.
+
+### Design First Level
+The layout of the first level will need to be planned along with the artists so that they can begin to model the scene. The plan of the level will need to account for the different mechanics present in the game including objects and hazards. The first level will be relatively short and will involve the player escaping from a burning building as a civilian, following correct fire safety procedures. The player will also need to answer trivia questions at certain points throughout the level.
+
+### Design Second Level
+The layout of the second level will need to be planned along with the artists so that they can begin to model the scene. The plan of the level will need to account for the different mechanics present in the game including objects and hazards. The second level will be a medium difficulty and will involve the player putting out a fire as a fire fighter, following correct fire safety procedures. The player will also need to answer trivia questions at certain points throughout the level.
+
+### Design Third Level
+The layout of the third level will need to be planned along with the artists so that they can begin to model the scene. The plan of the level will need to account for the different mechanics present in the game including objects and hazards. The third level will be a hard difficulty and will act as a final challenge for the player, combining everything from the previous levels. The player will also need to answer trivia questions at certain points throughout the level.
+
+### Design Menu
+The main menu of the game will not require many options other than a play button, quit button, level select, options, and credits. This will be easier to fully implement at the end of the development as the buttons will link to the content which already exists, tying together the elements of the game.
