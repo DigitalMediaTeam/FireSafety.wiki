@@ -102,3 +102,18 @@ Topic: Legal, Social, Ethical and Professional Issues
 Discussion: Are there any potential issues surrounding our game concept in relation to legal, ethical, social and professional standards?
 
 Outcome: Assessed potential issues with our game and wrote them down individually.
+
+
+## Meeting 29/10/2019
+
+Time: 10:00 AM
+
+Location: KW102
+
+Members Present: Meeting has not taken place yet
+
+Topic: Finalising project planning
+
+Discussion: Have we finished all necessary tasks to complete our project plan ahead of the deadline next week?
+
+Outcome: Meeting has not taken place yet
