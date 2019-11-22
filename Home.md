@@ -1,11 +1,20 @@
+# Project Repository
+
 This project repository contains all of our team work for the COMP1597 Digital Media Production coursework. This includes our artefact concept and vision, artefact requirements, project plan, prototype designs and evaluation and teamworking and minutes.
 
-Team Members:
+
+## Team Members:
+
 Gabriel Alabi
+
 Jiawei Zhen
+
 Joseph Gallear
+
 Neshko Manev
+
 Samuel Cabal
+
 
 ## Contents
 
