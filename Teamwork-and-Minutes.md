@@ -13,7 +13,7 @@ Topic 1: Brainstorming
 
 Discussion: Generating ideas for the artefact concept using brainstorming techniques
 
-Outcome: Came up with the idea for a fire safety game
+Outcome: Came up with the idea for a video game which is based on fire safety, added details to the artefact concept and vision page on the repository
 
 ## Meeting 11/10/2019
 
