@@ -32,5 +32,6 @@ The score system will be tracking the player's choices and actions throughout th
 
 
 # Artist Tasks
+![Artist Gantt Chart](https://i.imgur.com/kiDN04D.png)
 
 # Designer Tasks
