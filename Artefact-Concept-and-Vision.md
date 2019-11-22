@@ -3,7 +3,6 @@ Hello, this is a place for uploads of any prototypes and concept arts for the ga
 
 High Fidelity & Mood Board
 
-[img]https://i.imgur.com/fxqRl6M.jpg[/img]
 
 https://imgur.com/NLC52fr
 
