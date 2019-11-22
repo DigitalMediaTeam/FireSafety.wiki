@@ -1,1 +1,0 @@
-![](https://github.com/DigitalMediaTeam/FireSafety/blob/master/img023.jpg)
