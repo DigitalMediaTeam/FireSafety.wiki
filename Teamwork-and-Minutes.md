@@ -9,7 +9,7 @@ Location: KW102
 
 Members Present: Gabriel, Jiawei, Joseph, Samuel
 
-Topic 1: Brainstorming
+Topic: Brainstorming
 
 Discussion: Generating ideas for the artefact concept using brainstorming techniques
 
@@ -23,8 +23,11 @@ Location: KW102
 
 Members Present: Gabriel, Jiawei, Joseph, Neshko, Samuel
 
-Topic 1: 
+Topic: Project Management 
 
+Discussion: Which websites and software should we use for the most effective project management. We need a task list, schedule and repository
+
+Outcome: Signed up to Trello, Teamweek and GitHub so that they can be used for project management 
 
 ## Meeting 18/10/2019
 
