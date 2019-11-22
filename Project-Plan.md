@@ -33,5 +33,17 @@ The score system will be tracking the player's choices and actions throughout th
 
 # Artist Tasks
 ![Artist Gantt Chart](https://i.imgur.com/kiDN04D.png)
+## Artist Task Descriptions
+### Model and Texture Characters
+The characters in the game will include the player, firemen and civilians. These need to be modelled early so that the engineers can create the movement for the characters in Unity. The characters will also need to be rigged and textured so that they are ready to be put into the game.
+
+### Model and Texture Interactive Objects
+The interactive objects in the game will include fire extinguishers, doors, windows, fire alarms and elevators. These will need to be modelled and textured early so that the engineers can create the functionality.
+
+### Model, Texture and Light First Level
+
+### Model, Texture and Light Second Level
+
+### Model, Texture and Light Third Level
 
 # Designer Tasks
