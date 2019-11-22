@@ -50,3 +50,6 @@ The second level will be an indoor environment which will be filled with props, 
 The third level will be an indoor environment which will be filled with props, some of which have been created already. This has to be relatively late in development as it relies on the designer planning out the layout of the level. The level will also need to be textured with materials, and lights will need to be added to make it playable. These models will then be imported into Unity so that the engineers can add functionality to it.
 
 # Designer Tasks
+![Designer Gantt Chart](https://i.imgur.com/DgjxZQJ.png)
+## Designer Task Descriptions
+### task1
