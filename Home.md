@@ -5,15 +5,15 @@ This project repository contains all of our team work for the COMP1597 Digital M
 
 ## Team Members:
 
-#### Gabriel Alabi
+Gabriel Alabi
 
-#### Jiawei Zhen
+Jiawei Zhen
 
-#### Joseph Gallear
+Joseph Gallear
 
-#### Neshko Manev
+Neshko Manev
 
-#### Samuel Cabal
+Samuel Cabal
 
 
 ## Contents
