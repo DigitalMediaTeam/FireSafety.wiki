@@ -17,11 +17,8 @@ Requirements	                                                         Priority (
 12.	The player will be able to crouch	
 13.	There will be UI	
 14.	The environment will employ photo realism style
-
-
-
-
-
+15.     There will be background music in the game which changes when a fire breaks out
+16.     Hovering over buttons should provide feedback such as sound effect
 
 UI Requirements 	MOSCOW
 1.	There is a timer/health/oxygen bar on the top right	
