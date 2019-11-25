@@ -14,8 +14,8 @@ What is Internal Economy? Internal Economy of a game portrays the resources th
 ### LEVEL PROGRESSION
 Level Progression involves the player completing a certain task or objective in order to progress in a game, for example, in the similar artefact, the player must complete a certain number of objectives in order to progress through the level.
 ## ART STYLE 
-Secondly, the art style used in the similar artefact is the cel shaded visual style. 
-  
+Art Style or visual style represents the aesthetics of an artefact which can be categorised into 4 main groups: cell-shaded, photo realism, exaggerated, abstract. For the example provided above, the visual style is cell-shaded as it is a suitable approach in 2D games however for the group project, the artefact will be 3D therefore it will employ photo realism as its visual style. Most importantly, the main target audience will be university students where most of them live on campus and might have a lack of knowledge in fire safety. For this reason, photo realism will be much appropriate for a serious game.  
+
 https://imgur.com/dli2mGV
 Figure 1 CEL SHADED VISUAL STYLE OF THE SIMILAR ARTEFACT, (http://tiny.cc/6obbgz, 2015)
  
