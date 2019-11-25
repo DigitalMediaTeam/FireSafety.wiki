@@ -11,12 +11,13 @@ Requirements	                                                         Priority (
 6.	The game should count the user’s score	
 7.	The play will be able to jump	
 8.	The user will be able to escape the building	
-9.	The user not be able to jump unless healed	
-10.	The play we able to move objects	
-11.	 Fire/object will obstruct the player	
+9.	The user will not be able to jump unless healed	
+10.	The player will be able to move objects	
+11.	Fire/object will obstruct the player	
 12.	The player will be able to crouch	
-13.	There’s a UI	
-14.	The environment is realistic 	
+13.	There will be UI	
+14.	The environment will employ photo realism style
+
 
 
 
