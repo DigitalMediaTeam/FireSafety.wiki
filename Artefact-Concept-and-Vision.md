@@ -24,7 +24,7 @@ Isometric Sketches for certain locations in game by Jiawei Zhen
 ![](https://github.com/DigitalMediaTeam/FireSafety/blob/master/IMG_20191025_115120.jpg)
 ![](https://github.com/DigitalMediaTeam/FireSafety/blob/master/IMG_20191025_115111.jpg)
 
-Low fidelity design to show danger 
+Low fidelity design to show approaching danger
 ![](https://github.com/DigitalMediaTeam/FireSafety/blob/master/Fire%20safety%20low%20fidelity%20design.png)
 
 # Overview
