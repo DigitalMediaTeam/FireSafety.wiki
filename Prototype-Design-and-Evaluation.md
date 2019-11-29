@@ -11,19 +11,12 @@ The flow chart is a low-fidelity prototype which shows the entire process that t
 ### By Gabriel
 
 `//game just started`
-
 `If the game is opened {PlaySplashScreen()}`
-
 `//splashscreen is playing`
-
 `If splashscreen is completed{DisplayMainmenu(()}`
-
 `//mainmenu`
-
 `If play game button is selected {StartTheGame()}`
-
 `//Player is in the game world`
-
 `Loop`
 
 `{`
