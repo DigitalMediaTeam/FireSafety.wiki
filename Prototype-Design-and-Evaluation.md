@@ -8,7 +8,7 @@ The flow chart is a low-fidelity prototype which shows the entire process that t
 ![](https://github.com/DigitalMediaTeam/FireSafety/blob/master/Flow_Chart.png)
 
 
-![](https://github.com/DigitalMediaTeam/FireSafety/blob/master/img022.jpg)
+![](https://github.com/DigitalMediaTeam/FireSafety/blob/master/Low-fid%20Prototype.jpg)
 ![](https://github.com/DigitalMediaTeam/FireSafety/blob/master/img023.jpg)
 ![](https://github.com/DigitalMediaTeam/FireSafety/blob/master/img024.jpg)
 ![](https://github.com/DigitalMediaTeam/FireSafety/blob/master/Storyboard%20ph.jpg)
