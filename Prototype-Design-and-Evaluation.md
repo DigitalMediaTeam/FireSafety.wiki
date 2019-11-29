@@ -1,14 +1,5 @@
 This page will present and evaluate the low-fidelity and high-fidelity prototypes that have been created for the fire safety game project.
 
-High Fidelity & Mood Board
-
-
-https://imgur.com/NLC52fr
-
-https://imgur.com/vXUDAz5
-
-https://imgur.com/hlIEpmS
-
 
 Flow Chart
 
