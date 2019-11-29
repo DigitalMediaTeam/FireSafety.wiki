@@ -110,7 +110,7 @@ Time: 10:00 AM
 
 Location: KW102
 
-Members Present: Meeting has not taken place yet
+Members Present: Joseph, Neshko, Samuel
 
 Topic: Finalising project planning
 
