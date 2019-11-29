@@ -20,8 +20,6 @@ Isometric Sketches for certain locations in game by Jiawei Zhen
 Low fidelity design to show approaching danger
 ![](https://github.com/DigitalMediaTeam/FireSafety/blob/master/Fire%20safety%20low%20fidelity%20design.png)
 
-# Flow Chart
-### Created by Joseph
 
 GUI Concepts & Mood Board and High Fidelity Prototype designed by Neshko 
 
