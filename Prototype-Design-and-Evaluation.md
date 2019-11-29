@@ -13,7 +13,8 @@ The flow chart is a low-fidelity prototype which shows the entire process that t
 ![](https://github.com/DigitalMediaTeam/FireSafety/blob/master/img024.jpg)
 ![](https://github.com/DigitalMediaTeam/FireSafety/blob/master/Storyboard%20ph.jpg)
 
-Isometric Sketches for certain locations in game by Jiawei Zhen
+## Isometric Sketches for certain locations in game
+### Designed by Jiawei Zhen
 ![](https://github.com/DigitalMediaTeam/FireSafety/blob/master/IMG_20191025_115104.jpg)
 ![](https://github.com/DigitalMediaTeam/FireSafety/blob/master/IMG_20191025_115120.jpg)
 ![](https://github.com/DigitalMediaTeam/FireSafety/blob/master/IMG_20191025_115111.jpg)
