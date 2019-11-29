@@ -46,6 +46,8 @@ The flow chart is a low-fidelity prototype which shows the entire process that t
 
 
 
+## Storyboards
+### Designed by Samuel
 
 ![](https://github.com/DigitalMediaTeam/FireSafety/blob/master/Low-fid%20Prototype.jpg)
 ![](https://github.com/DigitalMediaTeam/FireSafety/blob/master/img023.jpg)
