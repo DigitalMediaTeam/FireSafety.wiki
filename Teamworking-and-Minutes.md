@@ -116,4 +116,4 @@ Topic: Finalising project planning
 
 Discussion: Have we finished all necessary tasks to complete our project plan ahead of the deadline next week?
 
-Outcome: Meeting has not taken place yet
+Outcome: Assessed all remaining tasks and formed a plan to complete them before next week.
