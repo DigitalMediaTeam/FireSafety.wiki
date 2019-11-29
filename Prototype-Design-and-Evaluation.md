@@ -1,9 +1,9 @@
 This page will present and evaluate the low-fidelity and high-fidelity prototypes that have been created for the fire safety game project.
 
 
-Flow Chart
+Flow Chart designed by Joseph
 
-https://imgur.com/a/fm6yoOB
+
 
 ![](https://github.com/DigitalMediaTeam/FireSafety/blob/master/img022.jpg)
 ![](https://github.com/DigitalMediaTeam/FireSafety/blob/master/img023.jpg)
