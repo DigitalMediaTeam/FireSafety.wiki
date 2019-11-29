@@ -3,6 +3,8 @@ This page will present and evaluate the low-fidelity and high-fidelity prototype
 
 Flow Chart designed by Joseph
 
+![](https://github.com/DigitalMediaTeam/FireSafety/blob/master/Flow_Chart.png)
+
 
 
 ![](https://github.com/DigitalMediaTeam/FireSafety/blob/master/img022.jpg)
