@@ -1,3 +1,5 @@
+this page will be removed soon i have moved everything from here to the prototypes page
+
 # PSEUDOCODE
 
 //game just started
