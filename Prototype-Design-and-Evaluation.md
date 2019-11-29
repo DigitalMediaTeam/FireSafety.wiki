@@ -23,7 +23,10 @@ Low fidelity design to show approaching danger
 
 GUI Concepts & Mood Board and High Fidelity Prototype designed by Neshko 
 
+
 ![](https://github.com/DigitalMediaTeam/FireSafety/blob/master/Mockup1.jpg) 
+
+![](https://github.com/DigitalMediaTeam/FireSafety/blob/master/Mockup2.jpg)
 
 ![UI Concepts](https://github.com/DigitalMediaTeam/FireSafety/blob/master/Final_One.png)
 
