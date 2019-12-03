@@ -4,28 +4,25 @@ MoSCoW (**M**ust have, **S**hould have, **C**ould have, **W**on't have)
 
 Functional Requirements
 1. The user can walk around the environment (M)
-2.
-2. The user is presented with a question at certain points in the game (M)	
-3. The user has a limited time to answer questions and beat the level (S)
-4. The questions are presented in a random order (S) 	
-5. The user can interact with objects (M)
-6. The game counts a score for the user (S)	
-7. The play will be able to jump	
-8. The user will be able to escape the building	
-9. The user will not be able to jump unless healed	
-10. The player will be able to move objects	
-11. Fire/object will obstruct the player	
-12. The player will be able to crouch	
-13. There will be UI	
-14. The environment will employ photo realism style
-15. There will be background music in the game which changes when a fire breaks out
-16. Hovering over buttons should provide feedback such as sound effect
+2. The user can jump if healed (S)
+3. The user can crouch (S)
+4. The user is presented with a question at certain points in the game (M)	
+5. The user has a limited time to answer questions and beat the level (S)
+6. The questions are presented in a random order (S)
+7. The player is corrected if they answer wrongly (S)
+8. The user can interact with objects (M)
+9. The game counts a score for the user (S)	
+10. The user can escape the building (M)		
+11. The user can move objects (C)
+12. Fire obstructs and damages the user (M)
+13. Smoke obstructs and damages the user (M)
+14. There is a health bar (M)
+15. There is an oxygen bar (S)
+16. There is background music (S)
+17. The art is realistic (M)
 
-UI Requirements 	MOSCOW
-1.	There is a timer/health/oxygen bar on the top right	
-2.	The question will be displayed on the bottom of the screen	
-3.	A “Correct” text will appear in the middle of the screen when answering a question correctly	
-4.	Text in the middle of the screen will appear correcting the player if the incorrect answer is chosen	
-
-
-
+Non-functional Requirements
+1. The game is realistic (M)
+2. The game is educational (M)
+3. The game promotes safety (M)
+4. The game is responsive (M)
