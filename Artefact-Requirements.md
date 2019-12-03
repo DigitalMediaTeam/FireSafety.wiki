@@ -3,7 +3,7 @@ This page will outline the functional and non-functional requirements of the art
 MoSCoW (**M**ust have, **S**hould have, **C**ould have, **W**on't have) 
 
 ### Functional Requirements
-1. The user can walk around the environment **(M)**
+1. _The user can walk around the environment_ **(M)**
 2. The user can jump if healed **(S)**
 3. The user can crouch **(S)**
 4. The user can sprint if healed **(S)**
