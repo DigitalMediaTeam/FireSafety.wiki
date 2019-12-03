@@ -10,11 +10,6 @@ https://imgur.com/vXUDAz5
 
 https://imgur.com/hlIEpmS
 
-
-Flow Chart
-
-https://imgur.com/a/fm6yoOB
-
 ![](https://github.com/DigitalMediaTeam/FireSafety/blob/master/img022.jpg)
 ![](https://github.com/DigitalMediaTeam/FireSafety/blob/master/img023.jpg)
 ![](https://github.com/DigitalMediaTeam/FireSafety/blob/master/img024.jpg)
