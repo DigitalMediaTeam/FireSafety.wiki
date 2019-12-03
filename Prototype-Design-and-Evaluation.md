@@ -7,6 +7,8 @@ The Unity prototype is a high-fidelity prototype in the form of a playable game.
 Another feature of the Unity prototype is the questions system. When the player stands in a question trigger zone, they will be prompted with a question and several options on their screen. During this state, the main game will be paused meaning that the player cannot move and they will not lose any health. If the player selects the correct option, they will be able to continue. However, if they select an incorrect option, they will lose health. This system is incomplete in the prototype as in the full game there will be a timer during the question mode, as well as a strike system where the player will lose if they answer 3 questions wrong in total. As well as this, none of the UI in the prototype is final as it is purely to demonstrate the functionality of the system. Some features missing from the prototype are the interactive objects such as fire extinguishers, alarms, and cloth, because these are unique to each level and do not form the most basic mechanics of the game.
 
 ![Unity Prototype Image](https://i.imgur.com/7zSKKtV.png)
+Screenshot from the Unity prototype demonstrating the question system as well as the health and oxygen bars
+
 
 ## Flow Chart
 ### Designed by Joseph
