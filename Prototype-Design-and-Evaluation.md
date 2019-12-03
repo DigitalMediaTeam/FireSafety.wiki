@@ -7,14 +7,14 @@ The Unity prototype is a high-fidelity prototype in the form of a playable game.
 Another feature of the Unity prototype is the questions system. When the player stands in a question trigger zone, they will be prompted with a question and several options on their screen. During this state, the main game will be paused meaning that the player cannot move and they will not lose any health. If the player selects the correct option, they will be able to continue. However, if they select an incorrect option, they will lose health. This system is incomplete in the prototype as in the full game there will be a timer during the question mode, as well as a strike system where the player will lose if they answer 3 questions wrong in total. As well as this, none of the UI in the prototype is final as it is purely to demonstrate the functionality of the system. Some features missing from the prototype are the interactive objects such as fire extinguishers, alarms, and cloth, because these are unique to each level and do not form the most basic mechanics of the game.
 
 ![Unity Prototype Image](https://i.imgur.com/7zSKKtV.png)
-Screenshot from the Unity prototype demonstrating the question system as well as the health and oxygen bars
-
+Fig. 1. Screenshot from the Unity prototype demonstrating the question system as well as the health and oxygen bars
 
 ## Flow Chart
 ### Designed by Joseph
 The flow chart is a low-fidelity prototype which shows the entire process that the player will go through when playing the game. It also demonstrates the decisions that will be presented to the player and the results of each choice that the player makes. This prototype is effective in planning the game as a system and how the player will progress through it. This is useful because it simplifies the game into a step by step process, giving an overview of the entire structure of each section. However, this prototype does not help to visualise the game, or to go into much detail as to what each section will contain.
 
 ![Flow Chart Image](https://github.com/DigitalMediaTeam/FireSafety/blob/master/Flow_Chart.png)
+Fig. 2. Flow Chart
 
 ## Pseudo Code
 ### By Gabriel
