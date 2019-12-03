@@ -1,9 +1,9 @@
-Please list below your functional and non-functional requirements. You must also prioritise those using the MoSCoW technique. You may refer to the lecture notes for a reminder of the different types of requirements and the above prioritisation technique.
+This page will outline the functional and non-functional requirements of the artefact. The MoSCoW technique will be used to prioritise the requirements based on if they must, should, could, or won't be included in the final product.
 
 MoSCoW (**M**ust have, **S**hould have, **C**ould have, **W**on't have) 
 
-Requirements	                                                         Priority (MoSCoW)
-1.	The user will be able to walk around the environment	(S)
+Functional Requirements
+1.	The user will be able to walk around the environment	(M)
 2.	The user will need to answer the given question to proceed to the next level	
 3.	The user will have a limited time to answer/beat the level	
 4.	The next question/level should be random 	
