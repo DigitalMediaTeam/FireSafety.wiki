@@ -3,23 +3,23 @@ This page will outline the functional and non-functional requirements of the art
 MoSCoW (**M**ust have, **S**hould have, **C**ould have, **W**on't have) 
 
 Functional Requirements
-1.	The user can walk around the environment (M)
+1. The user can walk around the environment (M)
 2.
-2.	The user is presented with a question at certain points in the game (M)	
-3.	The user has a limited time to answer questions and beat the level (S)
-4.	The questions are presented in a random order (S) 	
-5.	The user can interact with objects (M)
-6.	The game counts a score for the user (S)	
-7.	The play will be able to jump	
-8.	The user will be able to escape the building	
-9.	The user will not be able to jump unless healed	
-10.	The player will be able to move objects	
-11.	Fire/object will obstruct the player	
-12.	The player will be able to crouch	
-13.	There will be UI	
-14.	The environment will employ photo realism style
-15.     There will be background music in the game which changes when a fire breaks out
-16.     Hovering over buttons should provide feedback such as sound effect
+2. The user is presented with a question at certain points in the game (M)	
+3. The user has a limited time to answer questions and beat the level (S)
+4. The questions are presented in a random order (S) 	
+5. The user can interact with objects (M)
+6. The game counts a score for the user (S)	
+7. The play will be able to jump	
+8. The user will be able to escape the building	
+9. The user will not be able to jump unless healed	
+10. The player will be able to move objects	
+11. Fire/object will obstruct the player	
+12. The player will be able to crouch	
+13. There will be UI	
+14. The environment will employ photo realism style
+15. There will be background music in the game which changes when a fire breaks out
+16. Hovering over buttons should provide feedback such as sound effect
 
 UI Requirements 	MOSCOW
 1.	There is a timer/health/oxygen bar on the top right	
