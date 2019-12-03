@@ -1,4 +1,4 @@
-Hello, this is a place for uploads of any prototypes and concept arts for the game.
+This page will outline the concept and vision for the artefact, including ideas, research and visualisation
 
 
 High Fidelity & Mood Board
