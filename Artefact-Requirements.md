@@ -3,12 +3,13 @@ This page will outline the functional and non-functional requirements of the art
 MoSCoW (**M**ust have, **S**hould have, **C**ould have, **W**on't have) 
 
 Functional Requirements
-1.	The user will be able to walk around the environment	(M)
-2.	The user will need to answer the given question to proceed to the next level	
-3.	The user will have a limited time to answer/beat the level	
-4.	The next question/level should be random 	
-5.	The user will be able to interact with object	
-6.	The game should count the user’s score	
+1.	The user can walk around the environment (M)
+2.
+2.	The user is presented with a question at certain points in the game (M)	
+3.	The user has a limited time to answer questions and beat the level (S)
+4.	The questions are presented in a random order (S) 	
+5.	The user can interact with objects (M)
+6.	The game counts a score for the user (S)	
 7.	The play will be able to jump	
 8.	The user will be able to escape the building	
 9.	The user will not be able to jump unless healed	
