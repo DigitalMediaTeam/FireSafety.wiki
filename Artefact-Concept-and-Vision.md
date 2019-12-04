@@ -332,7 +332,7 @@ A star * has been placed next to the correct answer for each one
 -Domino's (Incorrect)
 
 
-# Research
+# Research(By Gabriel Alabi)
 This research will assess and analyse the art style, design considerations, input methodologies, rules and logic used by a similar artefact. The similar artefact is below
 * Fire Safety Educational game(http://tiny.cc/6obbgz, 2015)
 ## Design Considerations
@@ -358,7 +358,7 @@ Furthermore, Fire Safety Educational Game’s platform is the PC system utilizin
 ## RULES AND LOGIC
 Moreover, the rules and the logic in the Fire Safety Game births its game mechanics, and its game mechanics births its gameplay, (Adams Ernest and Dormans, 2012).   Gameplay are the challenges the game imposes on the player, and the actions the game permits the player to perform, (Adams Ernest and Dormans, 2012). For example, The main player in the fire safety educational game does not have infinite health, the character can die and fail the mission. The level can never progress if the main player does not complete the objective. 
 
-# Summary
+# Summary(By Gabriel Alabi)
 This summary will provide a synopsis of the digital artefact that my team plans to create, it will examine the following:
 1. The digital artefact’s context.
 2. The digital artefact’s genre.
