@@ -23,7 +23,7 @@ MoSCoW (**M**ust have, **S**hould have, **C**ould have, **W**on't have)
 18. The art style is realistic **(M)**
 19. The game has multiple levels **(S)**
 20. The user is graded at the end of the game **(C)**
-21. The user must be able to restart game **(M)**
+21. The user must be able to restart the game **(M)**
 
 ### Non-functional Requirements
 1. The game is realistic **(M)**
