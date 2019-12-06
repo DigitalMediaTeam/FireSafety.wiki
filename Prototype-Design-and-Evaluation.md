@@ -61,8 +61,9 @@ Fig. 2. Flow chart showing the process of the gameplay
 ### Designed by Samuel
 
 ![](https://github.com/DigitalMediaTeam/FireSafety/blob/master/Low-fid%20Prototype.jpg)
-![](https://github.com/DigitalMediaTeam/FireSafety/blob/master/img023.jpg)
-![](https://github.com/DigitalMediaTeam/FireSafety/blob/master/img024.jpg)
+![](https://i.imgur.com/xKVYILt.jpg)
+![](https://i.imgur.com/F9jHEyg.jpg)
+![](https://i.imgur.com/4PmIjL4.jpg)
 ![](https://github.com/DigitalMediaTeam/FireSafety/blob/master/Storyboard%20ph.jpg)
 
 ## Isometric Sketches for certain locations in game
