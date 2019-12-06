@@ -1,4 +1,4 @@
-This page will outline the concept and vision for the artefact, including ideas, research and vision
+This page will outline the concept and vision for the artefact, including ideas, research and vision. Most of the ideas for the project were generated during the brainstorming session, where the vertical thinking (S.C.A.M.P.E.R) technique was used. This technique involves taking an idea and seeing how it could be modified to improve or adapt it.
 
 # Overview
 
