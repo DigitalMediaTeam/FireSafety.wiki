@@ -24,6 +24,7 @@ MoSCoW (**M**ust have, **S**hould have, **C**ould have, **W**on't have)
 19. The game has multiple levels **(S)**
 20. The user is graded at the end of the game **(C)**
 21. The user must be able to restart the game **(M)**
+22. The GUI needs to be minimalistic and easy to use **(M)**
 
 ### Non-functional Requirements
 1. The game is realistic **(M)**
