@@ -67,9 +67,9 @@ Fig. 2. Flow chart showing the process of the gameplay
 
 ## Isometric Sketches for certain locations in game
 ### Designed by Jiawei Zhen
-![](https://github.com/DigitalMediaTeam/FireSafety/blob/master/IMG_20191025_115104.jpg)
-![](https://github.com/DigitalMediaTeam/FireSafety/blob/master/IMG_20191025_115120.jpg)
-![](https://github.com/DigitalMediaTeam/FireSafety/blob/master/IMG_20191025_115111.jpg)
+![](https://i.imgur.com/Yc1gdLk.jpg)
+![](https://i.imgur.com/kbx48Ke.jpg)
+![](https://i.imgur.com/LzFwjSV.jpg)
 
 Low fidelity design to show approaching danger
 ![](https://github.com/DigitalMediaTeam/FireSafety/blob/master/Fire%20safety%20low%20fidelity%20design.png)
