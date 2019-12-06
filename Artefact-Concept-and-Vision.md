@@ -1,27 +1,4 @@
-This page will outline the concept and vision for the artefact, including ideas, research and visualisation
-
-
-High Fidelity & Mood Board
-
-
-https://imgur.com/NLC52fr
-
-https://imgur.com/vXUDAz5
-
-https://imgur.com/hlIEpmS
-
-![](https://github.com/DigitalMediaTeam/FireSafety/blob/master/img022.jpg)
-![](https://github.com/DigitalMediaTeam/FireSafety/blob/master/img023.jpg)
-![](https://github.com/DigitalMediaTeam/FireSafety/blob/master/img024.jpg)
-![](https://github.com/DigitalMediaTeam/FireSafety/blob/master/Storyboard%20ph.jpg)
-
-Isometric Sketches for certain locations in game by Jiawei Zhen
-![](https://github.com/DigitalMediaTeam/FireSafety/blob/master/IMG_20191025_115104.jpg)
-![](https://github.com/DigitalMediaTeam/FireSafety/blob/master/IMG_20191025_115120.jpg)
-![](https://github.com/DigitalMediaTeam/FireSafety/blob/master/IMG_20191025_115111.jpg)
-
-Low fidelity design to show approaching danger
-![](https://github.com/DigitalMediaTeam/FireSafety/blob/master/Fire%20safety%20low%20fidelity%20design.png)
+This page will outline the concept and vision for the artefact, including ideas, research and vision
 
 # Overview
 
