@@ -4,7 +4,7 @@
 
 ### **Scrum Master:** Gabriel Alabi
 
-**Tasks set for the Sprint (Sprint Backlog):**
+### **Tasks set for the Sprint (Sprint Backlog):**
 
 The user can walk around the environment, sprint, crouch and jump (Joseph)
 
