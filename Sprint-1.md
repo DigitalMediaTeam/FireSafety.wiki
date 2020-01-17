@@ -1,8 +1,8 @@
 # Sprint 1
 
-**Dates:** 17/01/2020 – 24/01/2020
+#### **Dates:** 17/01/2020 – 24/01/2020
 
-**Scrum Master:** Gabriel Alabi
+#### **Scrum Master:** Gabriel Alabi
 
 **Tasks set for the Sprint (Sprint Backlog):**
 
