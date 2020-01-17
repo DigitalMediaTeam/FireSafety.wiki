@@ -8,7 +8,7 @@
 
 **Joseph** Player controller which can walk, run, jump and crouch
 
-**Gabriel** Implementing interactive objects **(Gabriel)**
+**Gabriel** Implementing interactive objects
 
 **Samuel** Environment box modelling first level hallway
 
