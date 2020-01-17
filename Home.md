@@ -18,7 +18,7 @@ Samuel Cabal (Artist)
 
 ## Contents
 
-### Term 1
+## Term 1
 
 ### [Artefact Concept and Vision](https://github.com/DigitalMediaTeam/FireSafety/wiki/Artefact-Concept-and-Vision)
 
@@ -30,6 +30,6 @@ Samuel Cabal (Artist)
 
 ### [Teamworking and Minutes](https://github.com/DigitalMediaTeam/FireSafety/wiki/Teamwork-and-Minutes)
 
-### Term 2
+## Term 2
 
-## [Sprint Reports](https://github.com/DigitalMediaTeam/FireSafety/wiki/Sprint-Reports)
+### [Sprint Reports](https://github.com/DigitalMediaTeam/FireSafety/wiki/Sprint-Reports)
