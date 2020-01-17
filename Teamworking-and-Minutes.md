@@ -89,7 +89,7 @@ Discussion: How do the requirements of our prototypes fit into the heuristics an
 Outcome: Evaluated the prototypes individually using heuristics and project requirements to see which aspects need more development.
 
 
-## Meeting 22/10/2019
+## Meeting 22/11/2019
 
 Time: 10:00 AM
 
@@ -104,7 +104,7 @@ Discussion: Are there any potential issues surrounding our game concept in relat
 Outcome: Assessed potential issues with our game and wrote them down individually.
 
 
-## Meeting 29/10/2019
+## Meeting 29/11/2019
 
 Time: 10:00 AM
 
@@ -117,3 +117,18 @@ Topic: Finalising project planning
 Discussion: Have we finished all necessary tasks to complete our project plan ahead of the deadline next week?
 
 Outcome: Assessed all remaining tasks and formed a plan to complete them before next week.
+
+
+## Meeting 17/01/2020
+
+Time: 10:00 AM
+
+Location: KW102
+
+Members Present: Gabriel, Jiawei, Joseph, Neshko
+
+Topic: Planning sprint 1
+
+Discussion: Which tasks will each member complete during this sprint?
+
+Outcome: Plan for sprint which was noted in 
