@@ -132,6 +132,7 @@ Topic: Planning sprint 1
 Discussion: Which tasks will each member complete during this sprint?
 
 Outcome: Plan for sprint which was noted in [Sprint Reports](https://github.com/DigitalMediaTeam/FireSafety/wiki/Sprint-Reports)
+
 Player controller which can walk, run, jump and crouch (Joseph)
 
 Implementing interactive objects (Gabriel)
