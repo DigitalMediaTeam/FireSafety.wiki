@@ -131,7 +131,7 @@ Topic: Planning sprint 1
 
 Discussion: Which tasks will each member complete during this sprint according to their role?
 
-Outcome: Plan for sprint 1 which was noted in [Sprint 1 Report](https://github.com/DigitalMediaTeam/FireSafety/wiki/Sprint-Reports#sprint-1)
+Outcome: Plan for sprint 1 which was noted in [Sprint 1 Report](https://github.com/DigitalMediaTeam/FireSafety/wiki/Sprint-1)
 
 The features implemented this week will be a player controller (Joseph) and box modelled levels (Nesh, Samuel, Jiawei) to allow enough functionality for the demonstration next week, as the player will be able to explore a level and interact with some objects (Gabriel).
 
