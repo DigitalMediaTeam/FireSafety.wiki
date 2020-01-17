@@ -134,3 +134,123 @@ Discussion: Which tasks will each member complete during this sprint according t
 Outcome: Plan for sprint 1 which was noted in [Sprint 1 Report](https://github.com/DigitalMediaTeam/FireSafety/wiki/Sprint-Reports#sprint-1)
 
 The features implemented this week will be a player controller and box modelled levels to allow enough functionality for the demonstration next week, as the player will be able to explore a level and interact with some objects.
+
+
+## Meeting 24/01/2020
+
+Time: 10:00 AM
+
+Location: KW102
+
+Members Present:
+
+Topic:
+
+Discussion:
+
+Outcome:
+
+
+## Meeting 31/01/2020
+
+Time: 10:00 AM
+
+Location: KW102
+
+Members Present:
+
+Topic:
+
+Discussion:
+
+Outcome:
+
+
+## Meeting 07/02/2020
+
+Time: 10:00 AM
+
+Location: KW102
+
+Members Present:
+
+Topic:
+
+Discussion:
+
+Outcome:
+
+
+## Meeting 14/02/2020
+
+Time: 10:00 AM
+
+Location: KW102
+
+Members Present:
+
+Topic:
+
+Discussion:
+
+Outcome:
+
+
+## Meeting 21/02/2020
+
+Time: 10:00 AM
+
+Location: KW102
+
+Members Present:
+
+Topic:
+
+Discussion:
+
+Outcome:
+
+
+## Meeting 28/02/2020
+
+Time: 10:00 AM
+
+Location: KW102
+
+Members Present:
+
+Topic:
+
+Discussion:
+
+Outcome:
+
+
+## Meeting 6/03/2020
+
+Time: 10:00 AM
+
+Location: KW102
+
+Members Present:
+
+Topic:
+
+Discussion:
+
+Outcome:
+
+
+## Meeting 13/03/2020
+
+Time: 10:00 AM
+
+Location: KW102
+
+Members Present:
+
+Topic:
+
+Discussion:
+
+Outcome:
