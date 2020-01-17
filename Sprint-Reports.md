@@ -8,8 +8,13 @@
 
 The user can walk around the environment, sprint, crouch and jump (Joseph)
 
-Environment box modelling first level (Nesh)
+Implementing interactive objects (Gabriel)
 
+Environment box modelling first level hallway (Samuel)
+
+Environment box modelling second level lab room (Neshko)
+
+Environment box modelling third level kitchen (Jiawei)
 
 Sprint Review - Report on what has been done and how: 
 
