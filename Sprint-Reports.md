@@ -6,15 +6,15 @@
 
 **Tasks set for the Sprint (Sprint Backlog):**
 
-Player controller which can walk, run, jump and crouch **(Joseph)**
+**Joseph** Player controller which can walk, run, jump and crouch
 
-Environment box modelling first level hallway **(Samuel)**
+**Gabriel** Implementing interactive objects **(Gabriel)**
 
-Environment box modelling second level lab room **(Neshko)**
+**Samuel** Environment box modelling first level hallway
 
-Environment box modelling third level kitchen **(Jiawei)**
+**Neshko** Environment box modelling second level lab room
 
-Implementing interactive objects **(Gabriel)**
+**Jiawei** Environment box modelling third level kitchen
 
 **Sprint Review - Report on what has been done and how:** 
 
