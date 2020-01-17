@@ -16,7 +16,7 @@ Neshko Manev (Designer)
 Samuel Cabal (Artist)
 
 
-## Contents
+# Contents
 
 ## Term 1
 
