@@ -4,7 +4,7 @@
 
 **Scrum Master:** Gabriel Alabi
 
-**Tasks set for the Sprint (Sprint Backlog):**
+### **Tasks set for the Sprint (Sprint Backlog):**
 
 **Joseph** - Player controller which can walk, run, jump and crouch
 
@@ -16,7 +16,7 @@
 
 **Jiawei** - Environment box modelling third level kitchen
 
-**Sprint Review - Report on what has been done and how:** 
+### **Sprint Review - Report on what has been done and how:** 
 
 
 
