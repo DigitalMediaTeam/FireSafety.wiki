@@ -18,6 +18,8 @@ Samuel Cabal (Artist)
 
 ## Contents
 
+### Term 1
+
 ### [Artefact Concept and Vision](https://github.com/DigitalMediaTeam/FireSafety/wiki/Artefact-Concept-and-Vision)
 
 ### [Artefact Requirements](https://github.com/DigitalMediaTeam/FireSafety/wiki/Artefact-Requirements)
@@ -27,3 +29,7 @@ Samuel Cabal (Artist)
 ### [Prototype Design and Evaluation](https://github.com/DigitalMediaTeam/FireSafety/wiki/Prototype-Design-and-Evaluation)
 
 ### [Teamworking and Minutes](https://github.com/DigitalMediaTeam/FireSafety/wiki/Teamwork-and-Minutes)
+
+### Term 2
+
+## [Sprint Reports](https://github.com/DigitalMediaTeam/FireSafety/wiki/Sprint-Reports)
