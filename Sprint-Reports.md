@@ -1,10 +1,12 @@
 # Sprint 1
 
+### **Sprint Information**
+
 **Dates:** 17/01/2020 – 24/01/2020
 
 **Scrum Master:** Gabriel Alabi
 
-### **Tasks set for the Sprint (Sprint Backlog):**
+### **Sprint Backlog:**
 
 **Joseph** - Player controller which can walk, run, jump and crouch
 
@@ -16,7 +18,7 @@
 
 **Jiawei** - Environment box modelling third level kitchen
 
-### **Sprint Review - Report on what has been done and how:** 
+### **Sprint Review:** 
 
 
 
