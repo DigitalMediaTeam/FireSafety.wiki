@@ -34,4 +34,4 @@
              used to create the model. 
 
 **Jiawei** - Worked on the modelling of the third level kitchen, a prototype of the lab room has been created. Maya was  
- used to create the model. 
+             used to create the model. 
