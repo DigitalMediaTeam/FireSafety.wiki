@@ -142,9 +142,9 @@ Time: 10:00 AM
 
 Location: KW102
 
-Members Present:
+Members Present: Gabriel, Jiawei, Joseph, Neshko, Samuel
 
-Topic:
+Topic: Planning sprint 2
 
 Discussion:
 
