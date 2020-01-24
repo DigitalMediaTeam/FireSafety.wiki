@@ -35,3 +35,5 @@ Samuel Cabal (Artist)
 ### [Teamworking and Minutes](https://github.com/DigitalMediaTeam/FireSafety/wiki/Teamwork-and-Minutes)
 
 ### [Sprint 1 Report](https://github.com/DigitalMediaTeam/FireSafety/wiki/Sprint-1)
+
+### [Sprint 2 Report](https://github.com/DigitalMediaTeam/FireSafety/wiki/Sprint-2)
