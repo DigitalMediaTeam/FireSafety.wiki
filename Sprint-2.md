@@ -6,14 +6,14 @@ Scrum Master:
 
 ### **Sprint Backlog:**
 
-Joseph - Implementing Questions System
+Joseph - Implementing questions system
 
-Gabriel - Implementing Health and Oxygen System?
+Gabriel - Implementing health and oxygen system?
 
-Samuel - 
+Samuel - Further modelling hallway level
 
-Neshko - 
+Neshko - Further modelling lab room level
 
-Jiawei - 
+Jiawei - Further modelling kitchen level
 
 ### **Sprint Review:** 
