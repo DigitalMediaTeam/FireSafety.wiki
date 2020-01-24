@@ -2,7 +2,7 @@
 
 **Dates:** 24/01/2020 – 7/02/2020
 
-**Scrum Master:** 
+**Scrum Master:** Samuel
 
 ### **Sprint Backlog:**
 
