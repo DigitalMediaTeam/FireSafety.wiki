@@ -6,15 +6,15 @@ Scrum Master: Gabriel Alabi
 
 ### **Sprint Backlog:**
 
-Joseph - Player controller which can walk, run, jump and crouch
+**Joseph** - Player controller which can walk, run, jump and crouch **(Requirements 1, 2, 3, 4)**
 
-Gabriel - Implementing interactive objects
+**Gabriel** - Implementing interactive objects **(Requirements 9, 12)**
 
-Samuel - Environment box modelling first level hallway
+**Samuel** - Environment box modelling first level hallway **(Requirements 19)**
 
-Neshko - Environment box modelling second level lab room
+**Neshko** - Environment box modelling second level lab room **(Requirements 19)**
 
-Jiawei - Environment box modelling third level kitchen
+**Jiawei** - Environment box modelling third level kitchen **(Requirements 19)**
 
 ### **Sprint Review:** 
 
