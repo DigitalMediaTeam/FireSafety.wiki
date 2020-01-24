@@ -146,9 +146,11 @@ Members Present: Gabriel, Jiawei, Joseph, Neshko, Samuel
 
 Topic: Planning sprint 2
 
-Discussion:
+Discussion: Which tasks will each member complete during this sprint according to their role?
 
-Outcome:
+Outcome: Plan for sprint 2 which was noted in [Sprint 2 Report](https://github.com/DigitalMediaTeam/FireSafety/wiki/Sprint-2)
+
+The features implemented this week will be the questions system (Joseph) and health and obstacles (Gabriel). The prototype models of the levels will also have more detail added to them (Nesh, Samuel, Jiawei).
 
 
 ## Meeting 31/01/2020
