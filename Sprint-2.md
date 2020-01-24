@@ -6,9 +6,9 @@ Scrum Master:
 
 ### **Sprint Backlog:**
 
-Joseph - 
+Joseph - Implementing Questions System
 
-Gabriel - 
+Gabriel - Implementing Health and Oxygen System?
 
 Samuel - 
 
