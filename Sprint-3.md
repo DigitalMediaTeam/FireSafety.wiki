@@ -8,11 +8,11 @@
 
 **Joseph** - Implement score and grading system **(Requirements 6, 8, 10, 20, 21)**
 
-**Gabriel** - Implement main menu and pause menu and fire extinguisher object **(Requirements 21, 22)**
+**Gabriel** - Implement main menu and pause menu and fire extinguisher object **(Requirements 21, 22, 24, 25)**
 
 **Samuel** - Further modelling hallway level **(Requirements 18, 19)**
 
-**Neshko** - Implementing particles and further modelling lab room level **(Requirements 18, 19)**
+**Neshko** - Implementing particles and further modelling lab room level **(Requirements 18, 19, 26)**
 
 **Jiawei** - Further modelling kitchen level **(Requirements 18, 19)**
 
