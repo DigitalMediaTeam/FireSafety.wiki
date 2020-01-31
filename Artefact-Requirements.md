@@ -26,6 +26,9 @@ MoSCoW (**M**ust have, **S**hould have, **C**ould have, **W**on't have)
 21. The user must be able to restart the game **(M)**
 22. The GUI needs to be minimalistic and easy to use **(M)**
 23. The user can transition between the levels **(M)**
+24. The game has a main menu **(M)**
+25. The game has a pause menu **(S)**
+26. The game has a particle system **(S)**
 
 ### Non-functional Requirements
 1. The game is realistic **(M)**
