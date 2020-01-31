@@ -8,7 +8,7 @@
 
 **Joseph** - Implement score and grading system **(Requirements 6, 8, 10, 20, 21)**
 
-**Gabriel** - Implement main menu and pause menu and fire extinguisher **(Requirements 21, 22, 24, 25)**
+**Gabriel** - Implement main menu, pause menu and fire extinguisher **(Requirements 21, 22, 24, 25)**
 
 **Samuel** - Further modelling hallway level **(Requirements 18, 19)**
 
