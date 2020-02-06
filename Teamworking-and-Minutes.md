@@ -150,7 +150,7 @@ Discussion: Which tasks will each member complete during this sprint according t
 
 Outcome: Plan for sprint 2 which was noted in [Sprint 2 Report](https://github.com/DigitalMediaTeam/FireSafety/wiki/Sprint-2)
 
-The features implemented this week will be the questions system (Joseph) and health and obstacles (Gabriel). The prototype models of the levels will also have more detail added to them (Nesh, Samuel, Jiawei).
+The features implemented this week will be the questions system (Joseph) and health and obstacles (Gabriel). The prototype models of the levels will also have more detail added to them (Neshko, Samuel, Jiawei).
 
 
 ## Meeting 31/01/2020
@@ -159,13 +159,15 @@ Time: 10:00 AM
 
 Location: KW102
 
-Members Present:
+Members Present: Gabriel, Joseph, Neshko, Samuel
 
-Topic:
+Topic: Sprint 2 Progress
 
-Discussion:
+Discussion: Are all of the tasks on schedule for sprint 2, is there any room for extra tasks?
 
 Outcome:
+All of the tasks are going according to plan, some team members have fully completed their tasks and have been given extra tasks to try and get ahead of the overall schedule. The questions system is complete (Joseph) and an extra aim is to complete the score and grading system by the end of the sprint (Joseph). The health and obstacles systems are complete (Gabriel) and an extra aim is to complete the menus and extinguisher object (Gabriel). The artists (Neshko, Samuel, Jiawei) will continue to work on modelling the levels for the game, but will also work on the particle system (Neshko).
+
 
 
 ## Meeting 07/02/2020
