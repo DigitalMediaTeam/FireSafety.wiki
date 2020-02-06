@@ -22,8 +22,8 @@
 
 **Gabriel** - Worked on the health and oxygen system, as well as the fire and smoke obstacles which are fully functional and implemented into the game. However, particle systems for the fire and smoke is now required from the artists which will be finalised in the next sprint.
 
-**Samuel** - Worked on the modelling of the first level (hallway) in Maya, but not yet implemented into Unity.
-             
 **Neshko** - Worked on the modelling of the second level (lab room) in Maya, which has been implemented into Unity in an almost completed form. In addition to this, began working on a particle system for the fire and smoke, as well as the fire extinguisher.
+
+**Samuel** - Worked on the modelling of the first level (hallway) in Maya, but not yet implemented into Unity.
 
 **Jiawei** - Worked on the modelling of the third level (kitchen) in Maya, but not yet implemented into Unity.
