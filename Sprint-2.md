@@ -17,3 +17,5 @@
 **Jiawei** - Further modelling kitchen level **(Requirements 18, 19)**
 
 ### **Sprint Review:** 
+
+All of the tasks are going according to plan, some team members have fully completed their tasks and have been given extra tasks to try and get ahead of the overall schedule. The questions system is complete (Joseph) and an extra aim is to complete the score and grading system by the end of the sprint (Joseph). The health and obstacles systems are complete (Gabriel) and an extra aim is to complete the menus and extinguisher object (Gabriel). The artists (Neshko, Samuel, Jiawei) will continue to work on modelling the levels for the game, but will also work on the particle system (Neshko).
