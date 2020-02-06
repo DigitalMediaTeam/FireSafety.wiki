@@ -18,20 +18,17 @@
 
 ### **Sprint Review:** 
 **Joseph** - Worked on the player controller, the player can walk, run, jump and crouch. The player controller is complete 
-             and working well. The player controller was implemented by adding a character controller component to the 
+             and functioning well. The player controller was implemented by adding a character controller component to the 
              player game object and adding a player movement script that uses the character controller to simulate 
              character motion. 
 
-**Gabriel** - Worked on the implementation of interactive objects, the player can interact and pickup objects. It is 
-              working well, however, it is not yet complete. The interactive objects was implemented by creating a base 
+**Gabriel** - Worked on the implementation of interactive objects, the player can interact and pick up objects. It is 
+              working well, however it is not yet complete. The interactive objects were implemented by creating a base 
               class called “Interactibles” and another class called “Pickups” that instantiates the base class enabling 
-              any object the Pickup script is added to to act like a player pickup.
+              any object with the Pickup script to act like a player pickup.
 
-**Samuel** - Worked on the modelling of the first level hallway, , a prototype of the lab room has been created. Maya was 
-             used to create the model
+**Samuel** - Worked on the modelling of the first level (hallway) in Maya, but not yet implemented into Unity.
              
-**Neshko** - Worked on the modelling of the second level lab room, a prototype of the lab room has been created. Maya was 
-             used to create the model. 
+**Neshko** - Worked on the modelling of the second level (lab room) in Maya, which has been implemented into Unity in a prototype form.
 
-**Jiawei** - Worked on the modelling of the third level kitchen, a prototype of the lab room has been created. Maya was  
-             used to create the model. 
+**Jiawei** - Worked on the modelling of the third level (kitchen) in Maya, but not yet implemented into Unity.
