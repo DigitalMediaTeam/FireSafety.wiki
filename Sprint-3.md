@@ -1,19 +1,19 @@
 ### **Sprint Information:**
 
-**Dates:** 7/02/2020
+**Dates:** 7/02/2020 - 21/02/2020
 
 **Scrum Master:** Neshko Manev
 
 ### **Sprint Backlog:**
 
-**Joseph** - Implement score and grading system **(Requirements 6, 8, 10, 20, 21)**
+**Joseph** - 
 
-**Gabriel** - Implement main menu, pause menu and fire extinguisher **(Requirements 21, 22, 24, 25)**
+**Gabriel** - 
 
-**Samuel** - Further modelling hallway level **(Requirements 18, 19)**
+**Samuel** - 
 
-**Neshko** - Implementing particles and further modelling lab room level **(Requirements 18, 19, 26)**
+**Neshko** - 
 
-**Jiawei** - Further modelling kitchen level **(Requirements 18, 19)**
+**Jiawei** - 
 
 ### **Sprint Review:** 
