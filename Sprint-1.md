@@ -6,15 +6,15 @@
 
 ### **Sprint Backlog:**
 
-**Joseph** - Player controller which can walk, run, jump and crouch **(Requirements 1, 2, 3, 4)**
+**Joseph** - Player controller which can walk, run, jump and crouch
 
-**Gabriel** - Implementing interactive objects **(Requirements 9, 12)**
+**Gabriel** - Implementing interactive objects
 
-**Samuel** - Environment box modelling first level hallway **(Requirements 19)**
+**Samuel** - Environment box modelling first level hallway
 
-**Neshko** - Environment box modelling second level lab room **(Requirements 19)**
+**Neshko** - Environment box modelling second level lab room
 
-**Jiawei** - Environment box modelling third level kitchen **(Requirements 19)**
+**Jiawei** - Environment box modelling third level kitchen
 
 ### **Sprint Review:** 
 **Joseph** - Worked on the player controller, the player can walk, run, jump and crouch. The player controller is complete 
