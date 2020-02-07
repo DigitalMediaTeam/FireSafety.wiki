@@ -176,14 +176,14 @@ Time: 10:00 AM
 
 Location: KW102
 
-Members Present:
+Members Present: Gabriel, Jiawei, Joseph, Neshko, Samuel
 
-Topic:
+Topic: Sprint 2 Completion, Beta Version
 
-Discussion:
+Discussion: Are all of the tasks complete for sprint 2, is the beta version ready, can we create a trailer?
 
 Outcome:
-
+All of the tasks have been completed on schedule for the end of sprint 2. The questions system is complete (Joseph), and an additional target of completing the score and grading system was also reached (Joseph). The health and obstacles systems are also complete (Gabriel), and an additional target of completing the fire extinguisher object was also reached (Gabriel). The particle system for the game is functional (Neshko) but needs to be triggered in the code (Gabriel). The artists (Neshko, Samuel, Jiawei) have completed a prototype of each level in the game to showcase in the trailer. To complete the beta version, a main menu and pause menu were created (Joseph) to form a complete loop where the player can pause, restart or exit the game at any point. Screen captures for the trailer have been recorded (Joseph, Samuel, Jiawei), so that they can be edited together in After Effects (Joseph) before the deadline tonight. In addition to this, a voiceover for the trailer will be recorded (Samuel) and played on top of the screen captures.
 
 ## Meeting 14/02/2020
 
