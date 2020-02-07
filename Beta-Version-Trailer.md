@@ -1,4 +1,4 @@
-# Beta Version
+# Beta Version Trailer
 
 This page contains a link to the trailer for the beta version of our game
 https://www.youtube.com/watch?v=HqL3mMjyFX4&feature=youtu.be
