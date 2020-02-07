@@ -6,13 +6,13 @@
 
 ### **Sprint Backlog:**
 
-**Joseph** - Questions and answers system **(Requirements 5, 6 ,7 ,8)**
+**Joseph** - Questions system, score and grading system, main and pause menu **(Requirements 5, 6 ,7 , 8, 10, 20, 21, 22, 24, 25)**
 
-**Gabriel** - Health/oxygen system and fire/smoke obstacles **(Requirements 13, 14, 15, 16)**
+**Gabriel** - Health/oxygen system and fire/smoke obstacles, fire extinguisher object **(Requirements 13, 14, 15, 16)**
 
 **Samuel** - Further modelling hallway level **(Requirements 18, 19)**
 
-**Neshko** - Further modelling lab room level **(Requirements 18, 19)**
+**Neshko** - Implementing particles and further modelling lab room level **(Requirements 18, 19, 26)**
 
 **Jiawei** - Further modelling kitchen level **(Requirements 18, 19)**
 
