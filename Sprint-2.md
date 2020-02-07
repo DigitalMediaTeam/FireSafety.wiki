@@ -18,7 +18,7 @@
 
 ### **Sprint Review:** 
 
-**Joseph** - Worked on the question and answer system, which is fully functional and implemented into the game. However, the system cannot be integrated into the levels yet as not all of the models for the rooms are fully complete. In addition to this, a stretch goal of working on the score and grading system was fully completed and implemented into the game.
+**Joseph** - Worked on the question and answer system, which is fully functional and implemented into the game. However, the system cannot be integrated into the levels yet as not all of the models for the rooms are fully complete. In addition to this, a stretch goal of working on the score and grading system was fully completed and implemented into the game. A main menu and pause menu for the game were also created to form a complete loop for the beta version.
 
 **Gabriel** - Worked on the health and oxygen system, as well as the fire and smoke obstacles which are fully functional and implemented into the game. However, particle systems for the fire and smoke is now required from the artists which will be finalised in the next sprint.
 
