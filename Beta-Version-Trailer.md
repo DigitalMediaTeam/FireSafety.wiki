@@ -1,2 +1,2 @@
 # Beta Version
-[![Fire Safety Game Beta Version Trailer](https://res.cloudinary.com/marcomontalbano/image/upload/v1581103227/video_to_markdown/images/youtube--HqL3mMjyFX4-c05b58ac6eb4c4700831b2b3070cd403.jpg)](https://www.youtube.com/watch?v=HqL3mMjyFX4&feature=youtu.be "Fire Safety Game Beta Version Trailer")
+[![Fire Safety Game Beta Version Trailer](https://i.imgur.com/JwlXuly.jpg)](https://www.youtube.com/watch?v=HqL3mMjyFX4&feature=youtu.be "Fire Safety Game Beta Version Trailer")
