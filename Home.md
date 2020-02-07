@@ -1,6 +1,6 @@
 # Project Repository
 
-This project repository contains all of our team work for the COMP1597 Digital Media Production coursework. This includes our artefact concept and the vision we have for it, our artefact requirements as a prioritised list, our project plan for term 2, our prototype designs and an evaluation of each one, and our team meeting minutes detailing our progress each week.
+This project repository contains all of our team work for the COMP1597 Digital Media Production coursework. This includes our artefact concept and the vision we have for it, our artefact requirements as a prioritised list, our project plan for term 2, our prototype designs and an evaluation of each one, and our team meeting minutes detailing our progress each week. In addition to this, during development the repository has been updated to include the project sprints and the beta version.
 
 
 ## Team Members:
