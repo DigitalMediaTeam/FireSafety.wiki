@@ -32,6 +32,8 @@ Samuel Cabal (Artist)
 
 ## Term 2
 
+### [Beta Version Trailer](https://github.com/DigitalMediaTeam/FireSafety/wiki/Beta-Version-Trailer)
+
 ### [Teamworking and Minutes](https://github.com/DigitalMediaTeam/FireSafety/wiki/Teamworking-and-Minutes#meeting-24012020)
 
 ### [Sprint 1 Report](https://github.com/DigitalMediaTeam/FireSafety/wiki/Sprint-1)
