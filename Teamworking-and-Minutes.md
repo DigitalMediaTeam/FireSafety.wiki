@@ -191,7 +191,7 @@ Time: 10:00 AM
 
 Location: KW102
 
-Members Present:
+Members Present: Jiawei, Joseph, Neshko, Samuel
 
 Topic:
 
