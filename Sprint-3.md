@@ -2,7 +2,7 @@
 
 **Dates:** 7/02/2020 - 21/02/2020
 
-**Scrum Master:** Neshko Manev
+**Scrum Master:** Jiawei Zhen
 
 ### **Sprint Backlog:**
 
@@ -10,10 +10,10 @@
 
 **Gabriel** - 
 
-**Samuel** - 
+**Samuel** - Further modelling
 
-**Neshko** - 
+**Neshko** - Further modelling
 
-**Jiawei** - 
+**Jiawei** - Further modelling
 
 ### **Sprint Review:** 
