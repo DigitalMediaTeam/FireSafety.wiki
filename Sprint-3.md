@@ -6,9 +6,9 @@
 
 ### **Sprint Backlog:**
 
-**Joseph** - Test the game to find potential bugs. 
+**Joseph** - White box testing the game to find potential bugs and write them down. 
 
-**Gabriel** - Test the game to find potential bugs.
+**Gabriel** - White box testing the game to find potential bugs and write them down.
 
 **Samuel** - Focus on finishing the modelling and texturing of the walls and floors. 
 
