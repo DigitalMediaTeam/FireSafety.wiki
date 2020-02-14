@@ -6,9 +6,9 @@
 
 ### **Sprint Backlog:**
 
-**Joseph** - Improve on the code to optimise the performance of the game. 
+**Joseph** - Test the game to find potential bugs. 
 
-**Gabriel** - Improve on the code to optimise the performance of the game. 
+**Gabriel** - Test the game to find potential bugs.
 
 **Samuel** - Focus on finishing the modelling and texturing of the walls and floors. 
 
