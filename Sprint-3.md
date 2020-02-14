@@ -6,9 +6,9 @@
 
 ### **Sprint Backlog:**
 
-**Joseph** - White box testing the game to find potential bugs and write them down. 
+**Joseph** - Add health bar to the game and fix the any potential bugs.
 
-**Gabriel** - White box testing the game to find potential bugs and write them down.
+**Gabriel** - Finish the coding that implements the functionality of an extinguisher. 
 
 **Samuel** - Focus on finishing the modelling and texturing of the walls and floors. 
 
