@@ -6,7 +6,7 @@
 
 ### **Sprint Backlog:**
 
-**Joseph** - Add health bar to the game and fix the any potential bugs.
+**Joseph** - Work on the time system. 
 
 **Gabriel** - Finish the coding that implements the functionality of an extinguisher. 
 
