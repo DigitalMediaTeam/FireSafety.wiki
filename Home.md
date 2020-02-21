@@ -39,3 +39,7 @@ Samuel Cabal (Artist)
 ### [Sprint 1 Report](https://github.com/DigitalMediaTeam/FireSafety/wiki/Sprint-1)
 
 ### [Sprint 2 Report](https://github.com/DigitalMediaTeam/FireSafety/wiki/Sprint-2)
+
+### [Sprint 3 Report](https://github.com/DigitalMediaTeam/FireSafety/wiki/Sprint-3)
+
+### [Sprint 4 Report](https://github.com/DigitalMediaTeam/FireSafety/wiki/Sprint-4)
