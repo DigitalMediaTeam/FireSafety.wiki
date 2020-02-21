@@ -191,13 +191,13 @@ Time: 10:00 AM
 
 Location: KW102
 
-Members Present: Jiawei, Joseph, Neshko, Samuel
+Members Present: Gabriel, Jiawei, Joseph, Neshko, Samuel
 
-Topic:
+Topic: Sprint 3 Planning
 
-Discussion:
+Discussion: Which tasks will each member complete during this sprint according to their role?
 
-Outcome:
+Outcome: Plan for sprint 3 which was noted in [Sprint 3 Report](https://github.com/DigitalMediaTeam/FireSafety/wiki/Sprint-3)
 
 
 ## Meeting 21/02/2020
@@ -206,7 +206,7 @@ Time: 10:00 AM
 
 Location: KW102
 
-Members Present:
+Members Present: Joseph, Neshko, Samuel
 
 Topic:
 
