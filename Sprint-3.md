@@ -6,7 +6,7 @@
 
 ### **Sprint Backlog:**
 
-**Joseph** - Work on the timer system and game over screen and situational questions. 
+**Joseph** - Work on the timer system, game over screen and situational questions. 
 
 **Gabriel** - Finish the coding that implements the functionality of an extinguisher. 
 
