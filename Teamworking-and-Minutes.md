@@ -133,7 +133,7 @@ Discussion: Which tasks will each member complete during this sprint according t
 
 Outcome: Plan for sprint 1 which was noted in [Sprint 1 Report](https://github.com/DigitalMediaTeam/FireSafety/wiki/Sprint-1)
 
-The features implemented this week will be a player controller (Joseph) and box modelled levels (Nesh, Samuel, Jiawei) to allow enough functionality for the demonstration next week, as the player will be able to explore a level and interact with some objects (Gabriel).
+The features implemented in this sprint will be a player controller (Joseph) and box modelled levels (Nesh, Samuel, Jiawei) to allow enough functionality for the demonstration next week, as the player will be able to explore a level and interact with some objects (Gabriel).
 
 
 ## Meeting 24/01/2020
@@ -150,7 +150,7 @@ Discussion: Which tasks will each member complete during this sprint according t
 
 Outcome: Plan for sprint 2 which was noted in [Sprint 2 Report](https://github.com/DigitalMediaTeam/FireSafety/wiki/Sprint-2)
 
-The features implemented this week will be the questions system (Joseph) and health and obstacles (Gabriel). The prototype models of the levels will also have more detail added to them (Neshko, Samuel, Jiawei).
+The features implemented in this sprint will be the questions system (Joseph) and health and obstacles (Gabriel). The prototype models of the levels will also have more detail added to them (Neshko, Samuel, Jiawei).
 
 
 ## Meeting 31/01/2020
@@ -199,6 +199,7 @@ Discussion: Which tasks will each member complete during this sprint according t
 
 Outcome: Plan for sprint 3 which was noted in [Sprint 3 Report](https://github.com/DigitalMediaTeam/FireSafety/wiki/Sprint-3)
 
+The features implemented this week will be the timer system and game over screen (Joseph) and finishing the extinguisher and obstacle mechanics (Gabriel), as well as fixing bugs in the health system (Gabriel). Additional models will be created for each level including a fire extinguisher for the lab room (Neshko), extra details for the lobby (Samuel) and the kitchen (Jiawei).
 
 ## Meeting 21/02/2020
 
