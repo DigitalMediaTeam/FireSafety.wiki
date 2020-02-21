@@ -2,7 +2,7 @@
 
 **Dates:** 28/02/2020 - 13/03/2020
 
-**Scrum Master:** Samuel Cabal
+**Scrum Master:**
 
 ### **Sprint Backlog:**
 
