@@ -18,12 +18,12 @@
 
 ### **Sprint Review:** 
 
-**Joseph** - 
+**Joseph** - Completed the coding and implementation of a timer system and also added a game over scene to the game and some situational questions.
 
 **Gabriel** - 
 
-**Samuel** - 
+**Samuel** - Completed most components/assets of a lobby. 
 
-**Neshko** - 
+**Neshko** - Modelled an extinguisher and added some details such as a radiator.
 
-**Jiawei** - 
+**Jiawei** - Finished the overall design and modelling of a kitchen, but not yet added animation. 
