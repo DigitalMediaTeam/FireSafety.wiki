@@ -8,7 +8,7 @@
 
 **Joseph** - Work on the timer system, game over screen and situational questions. 
 
-**Gabriel** - Finish the coding that implements the functionality of an extinguisher. 
+**Gabriel** - Finish the coding that implements the functionality of an extinguisher and fix the health system.
 
 **Samuel** - Focus on finishing the modelling and texturing of the walls and floors. 
 
