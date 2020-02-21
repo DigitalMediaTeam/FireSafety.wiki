@@ -20,7 +20,7 @@
 
 **Joseph** - Completed the coding and implementation of a timer system and also added a game over scene to the game and some situational questions.
 
-**Gabriel** - 
+**Gabriel** - Completed everything as mentioned.
 
 **Samuel** - Completed most components/assets of a lobby. 
 
