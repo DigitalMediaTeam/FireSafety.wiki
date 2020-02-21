@@ -207,7 +207,7 @@ Time: 10:00 AM
 
 Location: KW102
 
-Members Present: Joseph, Neshko, Samuel
+Members Present: Jiawei, Joseph, Neshko, Samuel
 
 Topic:
 
