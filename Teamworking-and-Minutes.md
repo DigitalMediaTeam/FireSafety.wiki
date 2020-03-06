@@ -215,28 +215,13 @@ Discussion: Are all of the tasks complete for sprint 3?
 
 Outcome: All of the tasks have been completed on schedule for the end of sprint 3. The timer system is complete (Joseph), and the game over screen has been connected to it (Joseph). In addition to this, situational questions have been implemented which are specifically placed throughout a level in areas which correspond to the required knowledge (Joseph). The extinguisher has been fully implemented (Gabriel), and all bugs in the health and obstacles system have been fixed (Gabriel). The artists (Neshko, Samuel, Jiawei) have refined the levels with additional models and a final model for the fire extinguisher has been created (Neshko). The levels are not fully complete, but they are on track to be implemented in the next sprint.
 
-## Meeting 28/02/2020
-
-Time: 10:00 AM
-
-Location: KW102
-
-Members Present:
-
-Topic:
-
-Discussion:
-
-Outcome:
-
-
 ## Meeting 6/03/2020
 
 Time: 10:00 AM
 
 Location: KW102
 
-Members Present:
+Members Present: Joseph,
 
 Topic:
 
