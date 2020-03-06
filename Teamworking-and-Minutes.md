@@ -221,14 +221,15 @@ Time: 10:00 AM
 
 Location: KW102
 
-Members Present: Joseph, Neshko, Samuel
+Members Present: Jiawei, Joseph, Neshko, Samuel
 
-Topic:
+Topic: Sprint 4 Planning
 
-Discussion:
+Discussion: Which tasks will each member complete during this sprint according to their role?
 
-Outcome:
+Outcome: Plan for sprint 4 which was noted in [Sprint 4 Report](https://github.com/DigitalMediaTeam/FireSafety/wiki/Sprint-4)
 
+The features implemented this week will be the audio system and level transitions (Joseph) and improving the fire fade and fire extinguisher aiming (Gabriel), as well as completing whitebox testing (Joseph, Gabriel). The modelling for each level will be completed and shared so that it can be implemented before the deadline (Jiawei, Neshko, Samuel). In addition to this, an improved version of the UI for the main menu will be created and implemented (Neshko). These are all of the remaining tasks which must be completed before the deadline next week.
 
 ## Meeting 13/03/2020
 
