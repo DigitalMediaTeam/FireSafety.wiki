@@ -8,7 +8,7 @@
 
 **Joseph** - Sourcing and implementing audio and implementing levels
 
-**Gabriel** - Making fire fade gradually instead of instant
+**Gabriel** - Making fire fade gradually instead of instant and whitebox bug testing table
 
 **Samuel** - Finishing modelling of level and sharing on google drive
 
