@@ -1,20 +1,20 @@
 ### **Sprint Information:**
 
-**Dates:** 28/02/2020 - 13/03/2020
+**Dates:** 06/03/2020 - 13/03/2020
 
-**Scrum Master:**
+**Scrum Master:** Neshko Manev
 
 ### **Sprint Backlog:**
 
-**Joseph** - 
+**Joseph** - Sourcing and implementing audio and implementing levels
 
-**Gabriel** - 
+**Gabriel** - Making fire fade gradually instead of instant
 
-**Samuel** - 
+**Samuel** - Finishing modelling of level and sharing on google drive
 
-**Neshko** - 
+**Neshko** - Finishing modelling of level and implementing new main menu UI
 
-**Jiawei** -  
+**Jiawei** - Finishing modelling of level and sharing on google drive
 
 ### **Sprint Review:** 
 
