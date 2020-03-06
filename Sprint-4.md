@@ -6,7 +6,7 @@
 
 ### **Sprint Backlog:**
 
-**Joseph** - Sourcing and implementing audio and implementing levels
+**Joseph** - Sourcing and implementing audio, implementing levels and whitebox bug testing table
 
 **Gabriel** - Making fire fade gradually instead of instant and whitebox bug testing table
 
