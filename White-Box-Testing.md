@@ -17,11 +17,11 @@ This page will show the bugs that were found during the white-box testing, what 
 | Collide with smoke | `ReduceOxygen()` | Decrease oxygen | &#x2705; |
 | Collide with door | `SceneManager.LoadScene()` | Next level | &#x2705; |
 | Collide with random trivia | `RandomQuestion()` | Display random question | &#x2705; |
-| Collide with fixed trivia | `SetQuestion()` | Display question | &#x2705; |
+| Collide with fixed trivia | `SetQuestion()` | Display fixed question | &#x2705; |
 | Spray collides with fire | `ReduceFireHealth()` | Decrease fire | &#x2705; |
-| Click correct answer | `playerController.Move()` | Player jump | &#x2705; |
-| Click incorrect answer | `playerController.Move()` | Player jump | &#x2705; |
-| Strikes is 3 | `playerController.Move()` | Player jump | &#x2705; |
-| Oxygen reaches 0 | `playerController.Move()` | Player jump | &#x2705; |
-| Health reaches 0 | `playerController.Move()` | Player jump | &#x2705; |
-| Timer reaches 0 | `playerController.Move()` | Player jump | &#x2705; |
+| Click correct answer | `CheckAnswer()` | Increase score | &#x2705; |
+| Click incorrect answer | `CheckAnswer()` | Increase strikes | &#x2705; |
+| Strikes is 3 | `LosePanel()` | Display end screen | &#x2705; |
+| Oxygen reaches 0 | `ReduceHealth()` | Decrease health | &#x2705; |
+| Health reaches 0 | `LosePanel()` | Display end screen | &#x2705; |
+| Timer reaches 0 | `LosePanel()` | Display end screen | &#x2705; |
