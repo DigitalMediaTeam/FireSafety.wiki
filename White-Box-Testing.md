@@ -10,9 +10,9 @@ This page will show the bugs that were found during the white-box testing, what 
 | Press Space key | `CharacterController.Move()` | Player jump | &#x274C; |
 | Press Shift key | `PlayerController.speed` | Player sprint | &#x2705;| 
 | Press Ctrl key | `CharacterController.height` | Player crouch | &#x2705; |
-| Press E key | `CharacterController.Move()` | Move backward | &#x2705; |
-| Press H key | `CharacterController.Move()` | Move right | &#x2705; |
-| Press left click | `Quaternion.Euler()` | Rotate camera | &#x2705; |
+| Press E key | `InteractWithObject()` | Pick up object | &#x2705; |
+| Press H key | `HolsterFireExtinguisher()` | Holster object | &#x2705; |
+| Press left click | `FireExtinguisher.SprayGas()` | Use extinguisher | &#x2705; |
 | Collide with fire | `playerController.Move()` | Player jump | &#x2705; |
 | Collide with smoke | `playerController.Move()` | Player jump | &#x2705; |
 | Collide with object | `playerController.Move()` | Player jump | &#x2705; |
