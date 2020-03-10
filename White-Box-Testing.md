@@ -12,8 +12,8 @@ This page includes a table outlining the inputs, methods, expected outputs and a
 | Press Space key | `CharacterController.Move()` | Player jump | &#x2705; |
 | Press Shift key | `PlayerController.speed` | Player sprint | &#x2705;| 
 | Press Ctrl key | `CharacterController.height` | Player crouch | &#x2705; |
-| Press E key | `InteractWithObject()` | Pick up object | &#x2705; |
-| Press H key | `HolsterFireExtinguisher()` | Holster object | &#x2705; |
+| Press E key on object | `InteractWithObject()` | Pick up object | &#x2705; |
+| Press H key with object | `HolsterFireExtinguisher()` | Holster object | &#x2705; |
 | Press left click | `SprayGas()` | Use extinguisher | &#x2705; |
 | Collide with fire | `ReduceHealth()` | Decrease health | &#x2705; |
 | Collide with smoke | `ReduceOxygen()` | Decrease oxygen | &#x2705; |
