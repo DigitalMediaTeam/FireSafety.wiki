@@ -17,8 +17,8 @@ This page will show the bugs that were found during the white-box testing, what 
 | Collide with smoke | `playerController.Move()` | Player jump | &#x2705; |
 | Collide with object | `playerController.Move()` | Player jump | &#x2705; |
 | Collide with door | `playerController.Move()` | Player jump | &#x2705; |
-| Collide with random question | `playerController.Move()` | Player jump | &#x2705; |
-| Collide with fixed question | `playerController.Move()` | Player jump | &#x2705; |
+| Collide with random trivia | `playerController.Move()` | Player jump | &#x2705; |
+| Collide with fixed trivia | `playerController.Move()` | Player jump | &#x2705; |
 | Click correct answer | `playerController.Move()` | Player jump | &#x2705; |
 | Click incorrect answer | `playerController.Move()` | Player jump | &#x2705; |
 | Strikes is 3 | `playerController.Move()` | Player jump | &#x2705; |
