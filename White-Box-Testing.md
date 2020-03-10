@@ -8,8 +8,8 @@ This page will show the bugs that were found during the white-box testing, what 
 | Press D key | `CharacterController.Move()` | Move right | &#x2705; |
 | Move mouse | `Quaternion.Euler()` | Rotate camera | &#x2705; |
 | Press Space key | `CharacterController.Move()` | Player jump | &#x274C; |
-| Press Shift key | `PlayerController.speed = 4` | Player sprint | &#x2705;| 
-| Press Ctrl key | `CharacterController.height = 1f` | Player crouch | &#x2705; |
+| Press Shift key | `PlayerController.speed` | Player sprint | &#x2705;| 
+| Press Ctrl key | `CharacterController.height` | Player crouch | &#x2705; |
 | Press E key | `CharacterController.Move()` | Move backwards | &#x2705; |
 | Press H key | `CharacterController.Move()` | Move right | &#x2705; |
 | Press left click | `Quaternion.Euler()` | Rotate camera | &#x2705; |
