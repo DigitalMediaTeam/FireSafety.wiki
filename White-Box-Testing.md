@@ -2,7 +2,7 @@ This page will show the bugs that were found during the white-box testing, what 
 
 | Input | Method | Expected Output | Actual Output | Fix |
 | --- | --- | --- | --- | --- |
-| Press W key | `test` | Move forwards | Move forwards | N/A | 
-| Press A key | `test` | Move left | Move left | N/A |
-| Press S key | `test` | Move backwards | Move backwards | N/A |
-| Press D key | `test` | Move right | Move right | N/A |
+| Press W key | `playerController.Move()` | Move forwards | Move forwards | N/A | 
+| Press A key | `playerController.Move()` | Move left | Move left | N/A |
+| Press S key | `playerController.Move()` | Move backwards | Move backwards | N/A |
+| Press D key | `playerController.Move()` | Move right | Move right | N/A |
