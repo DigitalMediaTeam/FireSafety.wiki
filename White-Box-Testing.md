@@ -4,7 +4,7 @@ This page will show the bugs that were found during the white-box testing, what 
 | --- | --- | --- | --- |
 | Press W key | `CharacterController.Move()` | Move forwards | Move forwards | 
 | Press A key | `CharacterController.Move()` | Move left | Move left |
-| Press S key | `CharacterController.Move()` | <span style="color:#FF0000"> This text will be red </span> | Move backwards |
+| Press S key | `CharacterController.Move()` | <div class="text-red mb-2"> .text-red on white </div> | Move backwards |
 | Press D key | `CharacterController.Move()` | Move right | Move right |
 | Move mouse | `Quaternion.Euler()` | Rotate camera | Rotate camera |
 | Press Space key | `playerController.Move()` | Player jump | Player jump |
