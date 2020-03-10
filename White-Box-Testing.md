@@ -16,7 +16,7 @@ This page will show the bugs that were found during the white-box testing, what 
 | Collide with fire | `ReduceHealth()` | Decrease health | &#x2705; |
 | Collide with smoke | `ReduceOxygen()` | Decrease oxygen | &#x2705; |
 | Collide with door | `SceneManager.LoadScene()` | Next level | &#x2705; |
-| Collide with random trivia | `RandomQuestion()` | Display random question | &#x274C;; |
+| Collide with random trivia | `RandomQuestion()` | Display random question | &#x274C; |
 | Collide with fixed trivia | `SetQuestion()` | Display fixed question | &#x2705; |
 | Spray collides with fire | `ReduceFireHealth()` | Decrease fire | &#x274C; |
 | Click correct answer | `CheckAnswer()` | Increase score | &#x2705; |
