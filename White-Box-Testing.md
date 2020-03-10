@@ -12,13 +12,13 @@ This page will show the bugs that were found during the white-box testing, what 
 | Press Ctrl key | `CharacterController.height` | Player crouch | &#x2705; |
 | Press E key | `InteractWithObject()` | Pick up object | &#x2705; |
 | Press H key | `HolsterFireExtinguisher()` | Holster object | &#x2705; |
-| Press left click | `FireExtinguisher.SprayGas()` | Use extinguisher | &#x2705; |
-| Collide with fire | `playerController.Move()` | Player jump | &#x2705; |
-| Collide with smoke | `playerController.Move()` | Player jump | &#x2705; |
-| Collide with object | `playerController.Move()` | Player jump | &#x2705; |
-| Collide with door | `playerController.Move()` | Player jump | &#x2705; |
-| Collide with random trivia | `playerController.Move()` | Player jump | &#x2705; |
-| Collide with fixed trivia | `playerController.Move()` | Player jump | &#x2705; |
+| Press left click | `SprayGas()` | Use extinguisher | &#x2705; |
+| Collide with fire | `ReduceHealth()` | Decrease health | &#x2705; |
+| Collide with smoke | `ReduceOxygen()` | Decrease oxygen | &#x2705; |
+| Collide with door | `SceneManager.LoadScene()` | Next level | &#x2705; |
+| Collide with random trivia | `RandomQuestion()` | Randomise question | &#x2705; |
+| Collide with fixed trivia | `SetQuestion()` | Display question | &#x2705; |
+| Spray collides with fire | `ReduceFireHealth()` | Decrease fire | &#x2705; |
 | Click correct answer | `playerController.Move()` | Player jump | &#x2705; |
 | Click incorrect answer | `playerController.Move()` | Player jump | &#x2705; |
 | Strikes is 3 | `playerController.Move()` | Player jump | &#x2705; |
