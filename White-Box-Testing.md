@@ -12,5 +12,16 @@ This page will show the bugs that were found during the white-box testing, what 
 | Press Ctrl key | `CharacterController.height = 1f` | Player crouch | &#x2705; |
 | Press E key | `CharacterController.Move()` | Move backwards | &#x2705; |
 | Press H key | `CharacterController.Move()` | Move right | &#x2705; |
-| Move mouse | `Quaternion.Euler()` | Rotate camera | &#x2705; |
-| Press Space key | `playerController.Move()` | Player jump | &#x274C; |
+| Press left click | `Quaternion.Euler()` | Rotate camera | &#x2705; |
+| Collide with fire | `playerController.Move()` | Player jump | &#x2705; |
+| Collide with smoke | `playerController.Move()` | Player jump | &#x2705; |
+| Collide with object | `playerController.Move()` | Player jump | &#x2705; |
+| Collide with door | `playerController.Move()` | Player jump | &#x2705; |
+| Collide with random question | `playerController.Move()` | Player jump | &#x2705; |
+| Collide with fixed question | `playerController.Move()` | Player jump | &#x2705; |
+| Click correct answer | `playerController.Move()` | Player jump | &#x2705; |
+| Click incorrect answer | `playerController.Move()` | Player jump | &#x2705; |
+| Strikes is 3 | `playerController.Move()` | Player jump | &#x2705; |
+| Oxygen reaches 0 | `playerController.Move()` | Player jump | &#x2705; |
+| Health reaches 0 | `playerController.Move()` | Player jump | &#x2705; |
+| Timer reaches 0 | `playerController.Move()` | Player jump | &#x2705; |
