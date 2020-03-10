@@ -1,6 +1,6 @@
 This page will show the bugs that were found during the white-box testing, what the cause was and how they were fixed.
 
-| Input | Method | Expected \n Output | Real \n Output |
+| Input | Method | Expected\ Output | Real\ Output |
 | --- | --- | --- | :---: |
 | Press W key | `CharacterController.Move()` | Move forward | &#x2705;| 
 | Press A key | `CharacterController.Move()` | Move left | &#x2705; |
