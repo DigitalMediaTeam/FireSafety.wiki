@@ -1,4 +1,4 @@
-This page will show the bugs that were found during the white-box testing, what the cause was and how they were fixed.
+This page includes a table outlining the inputs, methods, expected outputs and actual outputs of the white box testing. It also includes a summary of the findings from this test.
 
 | Input | Method | Expected Output | Output |
 | --- | --- | --- | :---: |
