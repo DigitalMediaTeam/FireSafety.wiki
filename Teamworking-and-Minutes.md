@@ -237,10 +237,10 @@ Time: 10:00 AM
 
 Location: KW102
 
-Members Present:
+Members Present: Gabriel, Jiawei, Joseph, Neshko, Samuel
 
-Topic:
+Topic: Sprint 4 Completion and Project Submission
 
-Discussion:
+Discussion: Are all of the tasks complete for sprint 4 and is the project ready to be submitted?
 
-Outcome:
+Outcome: All of the tasks have been completed on schedule for the end of sprint 4. The audio system is complete (Joseph), and all of the levels have been implemented and connected (Joseph). In addition to this, a whitebox test has been conducted to find remaining bugs in the game (Gabriel, Joseph). The fire health has been fully implemented (Gabriel), and all bugs with the fire extinguisher have been fixed (Gabriel). The artists (Neshko, Samuel, Jiawei) have finished modelling the levels and they have all been fully implemented into the game. The project is now ready to be submitted for the deadline today.
