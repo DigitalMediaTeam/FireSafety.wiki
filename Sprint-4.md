@@ -18,12 +18,12 @@
 
 ### **Sprint Review:** 
 
-**Joseph** - 
+**Joseph** - Completed the coding and implementation of audio, implemented the remaining levels with transitions between them, and completed the whitebox testing
 
-**Gabriel** - 
+**Gabriel** - Completed the fire obstacle health and fire extinguisher movement and worked on whitebox testing
 
-**Samuel** -  
+**Samuel** - Finished modelling the lobby level which is now implemented into the game
 
-**Neshko** - 
+**Neshko** - Finished modelling the lab level and implemented the UI
 
-**Jiawei** -  
+**Jiawei** - Finished modelling the kitchen level which is now implemented into the game
